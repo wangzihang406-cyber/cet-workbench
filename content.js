@@ -5,24 +5,24 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "src": "CGTN·China",
-      "title": "Bangkok hosts seminar on Xi's book on protecting human rights",
-      "link": "https://news.cgtn.com/news/2026-11-27/Bangkok-hosts-seminar-on-Xi-s-book-on-protecting-human-rights-1SpY0m6Brl6/p.html"
+      "title": "Nagasaki museum quietly drops Nanjing 'massacre' for 'incident'",
+      "link": "https://news.cgtn.com/news/2026-11-28/Nagasaki-museum-quietly-drops-Nanjing-massacre-for-incident--1SrDJ7WdkfS/p.html"
     },
     {
       "id": "n02",
       "date": "2026-11-27",
       "src": "CGTN·China",
-      "title": "Netherlands vows to counter US chip bill targeting ASML China sales",
-      "link": "https://news.cgtn.com/news/2026-11-27/Netherlands-vows-to-counter-US-chip-bill-targeting-ASML-China-sales-1SpiBiktaPC/p.html"
+      "title": "China-Mongolia-Russia intl. passenger train arrives in Ulan Bator",
+      "link": "https://news.cgtn.com/news/2026-11-27/China-Mongolia-Russia-intl-passenger-train-arrives-in-Ulan-Bator-1Sp9dgapp4c/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-11-26",
+      "date": "2026-11-27",
       "src": "CGTN·China",
-      "title": "China urges Japan to destroy abandoned chemical weapons",
-      "link": "https://news.cgtn.com/news/2026-11-26/China-urges-Japan-to-destroy-abandoned-chemical-weapons-1SnqFQ4FRmw/p.html"
+      "title": "Chinese spokesperson says Japan disrupts peace in Asia-Pacific",
+      "link": "https://news.cgtn.com/news/2026-11-27/Chinese-spokesperson-says-Japan-disrupts-peace-in-Asia-Pacific-1Sp9gszJIZ2/p.html"
     },
     {
       "id": "n04",
@@ -33,31 +33,31 @@ window.CET_CONTENT = {
     },
     {
       "id": "n05",
-      "date": "2026-11-25",
+      "date": "2026-11-24",
       "src": "CGTN·Travel",
-      "title": "How the Hani people shaped a living landscape through coexistence",
-      "link": "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html"
+      "title": "British-born Chinese woman sets out to reconnect with her roots",
+      "link": "https://news.cgtn.com/news/2026-11-24/British-born-Chinese-woman-sets-out-to-reconnect-with-her-roots--1SiZS4DdG0g/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-11-23",
+      "date": "2026-11-24",
       "src": "CGTN·Business",
-      "title": "EU Chamber in China: China-EU dialogue needs tangible results",
-      "link": "https://news.cgtn.com/news/2026-11-23/EU-Chamber-in-China-China-EU-dialogue-needs-tangible-results-1SjbMaUqW1G/p.html"
+      "title": "Constructive China-EU dialogue is key to addressing global issues",
+      "link": "https://news.cgtn.com/news/2026-11-24/Constructive-China-EU-dialogue-is-key-to-addressing-global-issues-1SkALbjCxtm/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-11-21",
-      "src": "CGTN·Business",
-      "title": "Why are global business leaders impressed by Shenzhen?",
-      "link": "https://news.cgtn.com/news/2026-11-21/Why-are-global-business-leaders-impressed-by-Shenzhen--1SfPUg2VZD2/p.html"
-    },
-    {
-      "id": "n08",
       "date": "2026-11-20",
       "src": "CGTN·Culture",
       "title": "New documentary explores Suzhou's Pingjiang Road",
       "link": "https://news.cgtn.com/news/2026-11-20/New-documentary-explores-Suzhou-s-Pingjiang-Road-1SdUcoH6vCg/p.html"
+    },
+    {
+      "id": "n08",
+      "date": "2026-11-19",
+      "src": "CGTN·Business",
+      "title": "Phase two of China-ROK free trade agreement negotiations concluded",
+      "link": "https://news.cgtn.com/news/2026-11-19/Phase-two-of-China-ROK-free-trade-agreement-negotiations-concluded-1SbN7PRe1Hi/p.html"
     },
     {
       "id": "n09",
@@ -68,10 +68,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
-      "date": "2026-11-15",
+      "date": "2026-11-18",
       "src": "CGTN·Business",
-      "title": "AmCham China president: Why stability matters for US-China business",
-      "link": "https://news.cgtn.com/news/2026-11-15/AmCham-China-president-Why-stability-matters-for-US-China-business-1S5axIt6vyE/p.html"
+      "title": "Citibank: China-Southeast Asia ties have evolved beyond trade",
+      "link": "https://news.cgtn.com/news/2026-11-18/Citibank-China-Southeast-Asia-ties-have-evolved-beyond-trade-1SaLLquJopq/p.html"
     },
     {
       "id": "n11",
@@ -82,17 +82,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n12",
-      "date": "2026-11-12",
+      "date": "2026-11-06",
       "src": "CGTN·Travel",
-      "title": "He Brought Mexican Flavors to China",
-      "link": "https://news.cgtn.com/news/2026-11-12/He-Brought-Mexican-Flavors-to-China-1S0w5WL8lB6/p.html"
+      "title": "How Tongling is protecting the Yangtze River",
+      "link": "https://news.cgtn.com/news/2026-11-06/How-Tongling-is-protecting-the-Yangtze-River-1RQWW76YOhW/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-05",
+      "date": "2026-11-04",
       "src": "CGTN·Travel",
-      "title": "Xiatang Shaobing: Baked in an upside-down wok",
-      "link": "https://news.cgtn.com/news/2026-11-05/Xiatang-Shaobing-Baked-in-an-upside-down-wok-1RLzPYI93B6/p.html"
+      "title": "How Ningbo is building its esports and digital cultural economy",
+      "link": "https://news.cgtn.com/news/2026-11-04/How-Ningbo-is-building-its-esports-and-digital-cultural-economy-1RNeAulJKWk/p.html"
     },
     {
       "id": "n14",
