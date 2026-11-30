@@ -1,7 +1,7 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
 "news": [
     {
       "id": "n01",
@@ -13,30 +13,30 @@ window.CET_CONTENT = {
     {
       "id": "n02",
       "date": "2026-11-27",
-      "src": "CGTN·Culture",
-      "title": "The Chinese dish likely behind Trump's 'beautiful hat' comment",
-      "link": "https://news.cgtn.com/news/2026-11-27/The-Chinese-dish-likely-behind-Trump-s-beautiful-hat-comment-1SpAKodXBoA/p.html"
-    },
-    {
-      "id": "n03",
-      "date": "2026-11-27",
       "src": "CGTN·Business",
       "title": "Chinese premier chairs State Council meeting on capital market reforms",
       "link": "https://news.cgtn.com/news/2026-11-27/Chinese-premier-chairs-State-Council-meeting-on-capital-market-reforms-1SpyOhw3iCY/p.html"
     },
     {
-      "id": "n04",
+      "id": "n03",
       "date": "2026-11-27",
       "src": "CGTN·China",
       "title": "Chinese business community urges US to withdraw proposed tariff hikes",
       "link": "https://news.cgtn.com/news/2026-11-27/Chinese-business-community-urges-US-to-withdraw-proposed-tariff-hikes-1SpJ8tBnWVi/p.html"
     },
     {
-      "id": "n05",
+      "id": "n04",
       "date": "2026-11-27",
       "src": "CGTN·China",
       "title": "The Iron Bond: Stories from Pak-China Friendship Hospital",
       "link": "https://news.cgtn.com/news/2026-11-27/The-Iron-Bond-Stories-from-Pak-China-Friendship-Hospital-1SpBuoXtDaM/p.html"
+    },
+    {
+      "id": "n05",
+      "date": "2026-11-25",
+      "src": "CGTN·Culture",
+      "title": "Lhasa's Old Streets and New Vibes, a Mix of Colors",
+      "link": "https://news.cgtn.com/news/2026-11-25/Lhasa-s-Old-Streets-and-New-Vibes-a-Mix-of-Colors--1SkJef0xJuM/p.html"
     },
     {
       "id": "n06",
@@ -55,16 +55,16 @@ window.CET_CONTENT = {
     {
       "id": "n08",
       "date": "2026-11-19",
-      "src": "CGTN·Business",
-      "title": "Global investors take long-term view of Chinese assets, executives say",
-      "link": "https://news.cgtn.com/news/2026-11-19/Global-investors-take-long-term-view-of-Chinese-assets-executives-say-1ScsW09Ury8/p.html"
+      "src": "CGTN·Culture",
+      "title": "Over half a century of diplomatic relations celebrated in Reykjavik",
+      "link": "https://news.cgtn.com/news/2026-11-19/Over-half-a-century-of-diplomatic-relations-celebrated-in-Reykjavik-1ScpXorYTxm/p.html"
     },
     {
       "id": "n09",
-      "date": "2026-11-18",
-      "src": "CGTN·Culture",
-      "title": "Conductor Marin Alsop leads Philly Orchestra's return to China",
-      "link": "https://news.cgtn.com/news/2026-11-18/Conductor-Marin-Alsop-leads-Philly-Orchestra-s-return-to-China-1SaquHoNE6k/p.html"
+      "date": "2026-11-19",
+      "src": "CGTN·Business",
+      "title": "Global investors take long-term view of Chinese assets, executives say",
+      "link": "https://news.cgtn.com/news/2026-11-19/Global-investors-take-long-term-view-of-Chinese-assets-executives-say-1ScsW09Ury8/p.html"
     },
     {
       "id": "n10",
@@ -75,10 +75,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n11",
-      "date": "2026-11-11",
+      "date": "2026-11-14",
       "src": "CGTN·Culture",
-      "title": "How Wuyuan Bay reclaimed its place in the city",
-      "link": "https://news.cgtn.com/news/2026-11-11/How-Wuyuan-Bay-reclaimed-its-place-in-the-city-1RZ1W7BK1ZS/p.html"
+      "title": "Fujian holds grand tribute to Mazu, China's beloved sea goddess",
+      "link": "https://news.cgtn.com/news/2026-11-14/Fujian-holds-grand-tribute-to-Mazu-China-s-beloved-sea-goddess-1S41yYO4RDW/p.html"
     },
     {
       "id": "n12",
