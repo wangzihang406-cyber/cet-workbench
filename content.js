@@ -5,108 +5,108 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-11-29",
-      "src": "CGTN·China",
-      "title": "Experts: Peace, exchanges remain mainstream in Taiwan",
-      "link": "https://news.cgtn.com/news/2026-11-29/Experts-Peace-exchanges-remain-mainstream-in-Taiwan-1SsRUWUzR6g/p.html"
+      "date": "2026-11-30",
+      "src": "CGTN·Business",
+      "title": "China-US business exchanges see strong momentum in 2026",
+      "link": "https://news.cgtn.com/news/2026-11-30/China-US-business-exchanges-see-strong-momentum-in-2026-1SuDTRTFhWE/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-11-27",
-      "src": "CGTN·Business",
-      "title": "Chinese premier chairs State Council meeting on capital market reforms",
-      "link": "https://news.cgtn.com/news/2026-11-27/Chinese-premier-chairs-State-Council-meeting-on-capital-market-reforms-1SpyOhw3iCY/p.html"
+      "date": "2026-11-30",
+      "src": "CGTN·China",
+      "title": "China outlines arrangements for DPRK leader's upcoming state visit",
+      "link": "https://news.cgtn.com/news/2026-11-30/China-outlines-arrangements-for-DPRK-leader-s-upcoming-state-visit-1SuKHgLI8bC/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "src": "CGTN·China",
-      "title": "Chinese business community urges US to withdraw proposed tariff hikes",
-      "link": "https://news.cgtn.com/news/2026-11-27/Chinese-business-community-urges-US-to-withdraw-proposed-tariff-hikes-1SpJ8tBnWVi/p.html"
+      "title": "Xi sends congratulatory letter to UNESCO meeting on cultural heritage",
+      "link": "https://news.cgtn.com/news/2026-11-30/Xi-sends-congratulatory-letter-to-UNESCO-meeting-on-cultural-heritage-1Sueq6kzobe/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "src": "CGTN·China",
-      "title": "The Iron Bond: Stories from Pak-China Friendship Hospital",
-      "link": "https://news.cgtn.com/news/2026-11-27/The-Iron-Bond-Stories-from-Pak-China-Friendship-Hospital-1SpBuoXtDaM/p.html"
+      "title": "2026 World Life Science Conference: Guangzhou welcomes global guests",
+      "link": "https://news.cgtn.com/news/2026-11-30/2026-World-Life-Science-Conference-Guangzhou-welcomes-global-guests--1Suj1QdV4Na/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-11-25",
+      "date": "2026-11-27",
       "src": "CGTN·Culture",
-      "title": "Lhasa's Old Streets and New Vibes, a Mix of Colors",
-      "link": "https://news.cgtn.com/news/2026-11-25/Lhasa-s-Old-Streets-and-New-Vibes-a-Mix-of-Colors--1SkJef0xJuM/p.html"
+      "title": "Buddha Jumps Over the Wall the crown jewel of Fujian cuisine",
+      "link": "https://news.cgtn.com/news/2026-11-27/Buddha-Jumps-Over-the-Wall-the-crown-jewel-of-Fujian-cuisine-1SpAMq8LnJS/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-11-24",
-      "src": "CGTN·Sports",
-      "title": "Zhao scores twice to keep China's U17 World Cup hopes alive",
-      "link": "https://news.cgtn.com/news/2026-11-24/Zhao-scores-twice-to-keep-China-s-U17-World-Cup-hopes-alive-1Skg2oGAL16/p.html"
+      "date": "2026-11-20",
+      "src": "CGTN·Business",
+      "title": "Full text: APEC Trade Digitalization Cooperation Framework (2027-2030)",
+      "link": "https://news.cgtn.com/news/2026-11-20/Full-text-APEC-Trade-Digitalization-Cooperation-Framework-2027-2030--1SdVk7mWOKA/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-11-23",
-      "src": "CGTN·Travel",
-      "title": "Mainland cultural trips attract visitors from Taiwan at travel fair",
-      "link": "https://news.cgtn.com/news/2026-11-23/Mainland-cultural-trips-attract-visitors-from-Taiwan-at-travel-fair-1Sj457qOWYw/p.html"
+      "date": "2026-11-18",
+      "src": "CGTN·Culture",
+      "title": "Conductor Marin Alsop leads Philly Orchestra's return to China",
+      "link": "https://news.cgtn.com/news/2026-11-18/Conductor-Marin-Alsop-leads-Philly-Orchestra-s-return-to-China-1SaquHoNE6k/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-11-19",
-      "src": "CGTN·Culture",
-      "title": "Over half a century of diplomatic relations celebrated in Reykjavik",
-      "link": "https://news.cgtn.com/news/2026-11-19/Over-half-a-century-of-diplomatic-relations-celebrated-in-Reykjavik-1ScpXorYTxm/p.html"
+      "date": "2026-11-18",
+      "src": "CGTN·Business",
+      "title": "Shenzhen-made electronics find growing market in Kenya",
+      "link": "https://newsaf.cgtn.com/news/2026-11-18/Shenzhen-made-electronics-find-growing-market-in-Kenya-1SaPmtO48Lu/p.html"
     },
     {
       "id": "n09",
-      "date": "2026-11-19",
-      "src": "CGTN·Business",
-      "title": "Global investors take long-term view of Chinese assets, executives say",
-      "link": "https://news.cgtn.com/news/2026-11-19/Global-investors-take-long-term-view-of-Chinese-assets-executives-say-1ScsW09Ury8/p.html"
+      "date": "2026-11-17",
+      "src": "CGTN·Sports",
+      "title": "Alcaraz dismantles Tiafoe while Medvedev beats Cobolli at ATP Finals",
+      "link": "https://news.cgtn.com/news/2026-11-17/Alcaraz-dismantles-Tiafoe-while-Medvedev-beats-Cobolli-at-ATP-Finals-1S8LSSiOhkk/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-11-17",
-      "src": "CGTN·Business",
-      "title": "China-ASEAN cooperation injects new momentum into regional economy",
-      "link": "https://news.cgtn.com/news/2026-11-17/China-ASEAN-cooperation-injects-new-momentum-into-regional-economy-1S96dy0OkHm/p.html"
+      "date": "2026-11-16",
+      "src": "CGTN·Culture",
+      "title": "Where snow meets azure: The enchanting heart-shaped lake of Xizang",
+      "link": "https://news.cgtn.com/news/2026-11-16/Where-snow-meets-azure-The-enchanting-heart-shaped-lake-of-Xizang-1S7qFIrq9Lq/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-11-14",
-      "src": "CGTN·Culture",
-      "title": "Fujian holds grand tribute to Mazu, China's beloved sea goddess",
-      "link": "https://news.cgtn.com/news/2026-11-14/Fujian-holds-grand-tribute-to-Mazu-China-s-beloved-sea-goddess-1S41yYO4RDW/p.html"
+      "date": "2026-11-15",
+      "src": "CGTN·Travel",
+      "title": "Navigating a Chinese Gym? Master These Essential Workout Terms",
+      "link": "https://news.cgtn.com/news/2026-11-15/Navigating-a-Chinese-Gym-Master-These-Essential-Workout-Terms-1S5jWxtj2Wk/p.html"
     },
     {
       "id": "n12",
-      "date": "2026-11-11",
+      "date": "2026-11-05",
       "src": "CGTN·Travel",
-      "title": "Hongcun village: An open-air art studio",
-      "link": "https://news.cgtn.com/news/2026-11-11/Hongcun-village-An-open-air-art-studio-1RW10IZ0FZ6/p.html"
+      "title": "Swans rest ahead of migration as snow graces Daqing's wetland",
+      "link": "https://news.cgtn.com/news/2026-11-05/Swans-rest-ahead-of-migration-as-snow-graces-Daqing-s-wetland-1RP3p3oG1nq/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-07",
+      "date": "2026-11-04",
       "src": "CGTN·Travel",
-      "title": "A taste of Shantou: Fresh seafood rice rolls",
-      "link": "https://news.cgtn.com/news/2026-11-07/A-taste-of-Shantou-Fresh-seafood-rice-rolls-1RSqvl5A8Du/p.html"
+      "title": "Miao Embroidery: A letter without words",
+      "link": "https://news.cgtn.com/news/2026-11-04/Miao-Embroidery-A-letter-without-words-1RNjC3WHgpa/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-10-15",
+      "date": "2026-10-22",
       "src": "CGTN·Sports",
-      "title": "2026 Baoji Marathon unveils medal design",
-      "link": "https://news.cgtn.com/news/2026-10-15/2026-Baoji-Marathon-unveils-medal-design-1Rgm7JdaeBO/p.html"
+      "title": "China reaches men's and women's team semifinals at Asian Championships",
+      "link": "https://news.cgtn.com/news/2026-10-22/China-reaches-men-s-and-women-s-team-semifinals-at-Asian-Championships-1RrzZQfGVtS/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-13",
+      "date": "2026-10-14",
       "src": "CGTN·Sports",
-      "title": "Alcaraz exits Shanghai Masters in straight-sets loss",
-      "link": "https://news.cgtn.com/news/2026-10-13/Alcaraz-exits-Shanghai-Masters-in-straight-sets-loss-1RcAQwKYvQI/p.html"
+      "title": "Wushu set to make historic Olympic debut at 2026 Dakar Youth Games",
+      "link": "https://news.cgtn.com/news/2026-10-14/Wushu-set-to-make-historic-Olympic-debut-at-2026-Dakar-Youth-Games-1RedzqVdfYk/p.html"
     }
   ],
   "readings": [
