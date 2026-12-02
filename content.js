@@ -1,112 +1,112 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
 "news": [
     {
       "id": "n01",
-      "date": "2026-11-30",
-      "src": "CGTN·Business",
-      "title": "China-US business exchanges see strong momentum in 2026",
-      "link": "https://news.cgtn.com/news/2026-11-30/China-US-business-exchanges-see-strong-momentum-in-2026-1SuDTRTFhWE/p.html"
+      "date": "2026-12-01",
+      "src": "CGTN·Culture",
+      "title": "Ski, soak, strike: How Arxan is drawing the world to its snow season",
+      "link": "https://news.cgtn.com/news/2026-12-01/Ski-soak-strike-How-Arxan-is-drawing-the-world-to-its-snow-season-1SwjiGRkhiM/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "src": "CGTN·China",
-      "title": "China outlines arrangements for DPRK leader's upcoming state visit",
-      "link": "https://news.cgtn.com/news/2026-11-30/China-outlines-arrangements-for-DPRK-leader-s-upcoming-state-visit-1SuKHgLI8bC/p.html"
+      "title": "CPC marks 140th birth anniversary of veteran leader Zhu De",
+      "link": "https://news.cgtn.com/news/2026-12-01/CPC-marks-140th-birth-anniversary-of-veteran-leader-Zhu-De-1SwilZmQt4Q/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-11-30",
-      "src": "CGTN·China",
-      "title": "Xi sends congratulatory letter to UNESCO meeting on cultural heritage",
-      "link": "https://news.cgtn.com/news/2026-11-30/Xi-sends-congratulatory-letter-to-UNESCO-meeting-on-cultural-heritage-1Sueq6kzobe/p.html"
+      "date": "2026-11-29",
+      "src": "CGTN·Business",
+      "title": "BizDataDive: Deepening China-Africa economic and trade cooperation",
+      "link": "https://news.cgtn.com/news/2026-11-29/BizDataDive-Deepening-China-Africa-economic-and-trade-cooperation-1SsSEr6KHrW/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-11-30",
+      "date": "2026-11-29",
       "src": "CGTN·China",
-      "title": "2026 World Life Science Conference: Guangzhou welcomes global guests",
-      "link": "https://news.cgtn.com/news/2026-11-30/2026-World-Life-Science-Conference-Guangzhou-welcomes-global-guests--1Suj1QdV4Na/p.html"
+      "title": "China conducts military, law-enforcement patrols around Huangyan Dao",
+      "link": "https://news.cgtn.com/news/2026-11-29/China-conducts-military-law-enforcement-patrols-around-Huangyan-Dao-1StaAMKpO8M/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-11-27",
-      "src": "CGTN·Culture",
-      "title": "Buddha Jumps Over the Wall the crown jewel of Fujian cuisine",
-      "link": "https://news.cgtn.com/news/2026-11-27/Buddha-Jumps-Over-the-Wall-the-crown-jewel-of-Fujian-cuisine-1SpAMq8LnJS/p.html"
+      "date": "2026-11-29",
+      "src": "CGTN·China",
+      "title": "The first words awaiting astronauts back on Earth",
+      "link": "https://news.cgtn.com/news/2026-11-29/The-first-words-awaiting-astronauts-back-on-Earth-1StbCvzawrS/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-11-20",
-      "src": "CGTN·Business",
-      "title": "Full text: APEC Trade Digitalization Cooperation Framework (2027-2030)",
-      "link": "https://news.cgtn.com/news/2026-11-20/Full-text-APEC-Trade-Digitalization-Cooperation-Framework-2027-2030--1SdVk7mWOKA/p.html"
+      "date": "2026-11-23",
+      "src": "CGTN·Travel",
+      "title": "Who is really dancing? The magic of rod puppetry",
+      "link": "https://news.cgtn.com/news/2026-11-23/Who-is-really-dancing-The-magic-of-rod-puppetry-1Sj9HuypcJi/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-11-18",
+      "date": "2026-11-20",
       "src": "CGTN·Culture",
-      "title": "Conductor Marin Alsop leads Philly Orchestra's return to China",
-      "link": "https://news.cgtn.com/news/2026-11-18/Conductor-Marin-Alsop-leads-Philly-Orchestra-s-return-to-China-1SaquHoNE6k/p.html"
+      "title": "New documentary explores Suzhou's Pingjiang Road",
+      "link": "https://news.cgtn.com/news/2026-11-20/New-documentary-explores-Suzhou-s-Pingjiang-Road-1SdUcoH6vCg/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-11-18",
+      "date": "2026-11-19",
       "src": "CGTN·Business",
-      "title": "Shenzhen-made electronics find growing market in Kenya",
-      "link": "https://newsaf.cgtn.com/news/2026-11-18/Shenzhen-made-electronics-find-growing-market-in-Kenya-1SaPmtO48Lu/p.html"
+      "title": "Bridging via APEC: The cooperation blueprint for the 'Mexico Plan'",
+      "link": "https://news.cgtn.com/news/2026-11-19/Bridging-via-APEC-The-cooperation-blueprint-for-the-Mexico-Plan--1Scri6P5wek/p.html"
     },
     {
       "id": "n09",
-      "date": "2026-11-17",
-      "src": "CGTN·Sports",
-      "title": "Alcaraz dismantles Tiafoe while Medvedev beats Cobolli at ATP Finals",
-      "link": "https://news.cgtn.com/news/2026-11-17/Alcaraz-dismantles-Tiafoe-while-Medvedev-beats-Cobolli-at-ATP-Finals-1S8LSSiOhkk/p.html"
+      "date": "2026-11-19",
+      "src": "CGTN·Business",
+      "title": "Academic: China innovation to drive transformation in APEC economies",
+      "link": "https://news.cgtn.com/news/2026-11-19/Academic-China-innovation-to-drive-transformation-in-APEC-economies-1SaCZtB9Vjq/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-11-16",
+      "date": "2026-11-17",
       "src": "CGTN·Culture",
-      "title": "Where snow meets azure: The enchanting heart-shaped lake of Xizang",
-      "link": "https://news.cgtn.com/news/2026-11-16/Where-snow-meets-azure-The-enchanting-heart-shaped-lake-of-Xizang-1S7qFIrq9Lq/p.html"
+      "title": "How Chinese Are You? Take the China Quiz Challenge!",
+      "link": "https://news.cgtn.com/news/2026-11-17/How-Chinese-Are-You-Take-the-China-Quiz-Challenge--1S9vuaIEzG8/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-11-15",
-      "src": "CGTN·Travel",
-      "title": "Navigating a Chinese Gym? Master These Essential Workout Terms",
-      "link": "https://news.cgtn.com/news/2026-11-15/Navigating-a-Chinese-Gym-Master-These-Essential-Workout-Terms-1S5jWxtj2Wk/p.html"
+      "date": "2026-11-14",
+      "src": "CGTN·Sports",
+      "title": "Dakar 2026 closes as Africa's historic first Olympic event ends",
+      "link": "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html"
     },
     {
       "id": "n12",
-      "date": "2026-11-05",
+      "date": "2026-11-09",
       "src": "CGTN·Travel",
-      "title": "Swans rest ahead of migration as snow graces Daqing's wetland",
-      "link": "https://news.cgtn.com/news/2026-11-05/Swans-rest-ahead-of-migration-as-snow-graces-Daqing-s-wetland-1RP3p3oG1nq/p.html"
+      "title": "Finding the whole in the fragments",
+      "link": "https://news.cgtn.com/news/2026-11-09/Finding-the-whole-in-the-fragments-1RVCTAjYcy4/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-04",
+      "date": "2026-11-05",
       "src": "CGTN·Travel",
-      "title": "Miao Embroidery: A letter without words",
-      "link": "https://news.cgtn.com/news/2026-11-04/Miao-Embroidery-A-letter-without-words-1RNjC3WHgpa/p.html"
+      "title": "Mastering the bamboo: Centuries of Huizhou craftsmanship in Hongcun",
+      "link": "https://news.cgtn.com/news/2026-11-05/Mastering-the-bamboo-Centuries-of-Huizhou-craftsmanship-in-Hongcun-1RKdPwFFPgc/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-10-22",
+      "date": "2026-10-20",
       "src": "CGTN·Sports",
-      "title": "China reaches men's and women's team semifinals at Asian Championships",
-      "link": "https://news.cgtn.com/news/2026-10-22/China-reaches-men-s-and-women-s-team-semifinals-at-Asian-Championships-1RrzZQfGVtS/p.html"
+      "title": "China off to flying start as Cui wins first gold at Asian Para Games",
+      "link": "https://news.cgtn.com/news/2026-10-20/China-off-to-flying-start-as-Cui-wins-first-gold-at-Asian-Para-Games-1Rogsl5mDL2/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-14",
+      "date": "2026-10-09",
       "src": "CGTN·Sports",
-      "title": "Wushu set to make historic Olympic debut at 2026 Dakar Youth Games",
-      "link": "https://news.cgtn.com/news/2026-10-14/Wushu-set-to-make-historic-Olympic-debut-at-2026-Dakar-Youth-Games-1RedzqVdfYk/p.html"
+      "title": "Buyunchaokete shines on serve to book Shanghai showdown with Ruud",
+      "link": "https://news.cgtn.com/news/2026-10-09/Buyunchaokete-shines-on-serve-to-book-Shanghai-showdown-with-Ruud-1R5YrkX44us/p.html"
     }
   ],
   "readings": [
