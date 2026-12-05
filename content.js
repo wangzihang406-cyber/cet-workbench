@@ -5,108 +5,108 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "src": "CGTN·China",
-      "title": "Next World: Redefining human-machine interaction",
-      "link": "https://news.cgtn.com/news/2026-12-03/Next-World-Redefining-human-machine-interaction-1SzwhInHokM/p.html"
+      "title": "The world's fastest high-speed train completes design finalization",
+      "link": "https://news.cgtn.com/news/2026-12-05/The-world-s-fastest-high-speed-train-completes-design-finalization-1SCw3msl2Zq/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-01",
-      "src": "CGTN·Culture",
-      "title": "Ski, soak, strike: How Arxan is drawing the world to its snow season",
-      "link": "https://news.cgtn.com/news/2026-12-01/Ski-soak-strike-How-Arxan-is-drawing-the-world-to-its-snow-season-1SwjiGRkhiM/p.html"
+      "date": "2026-12-04",
+      "src": "CGTN·China",
+      "title": "North China leopard mom and cubs caught on camera",
+      "link": "https://news.cgtn.com/news/2026-12-04/North-China-leopard-mom-and-cubs-caught-on-camera-1SB7wAcYi8E/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-01",
-      "src": "CGTN·Business",
-      "title": "It wasn't a meteor, it was Shenzhou-23 coming home",
-      "link": "https://news.cgtn.com/news/2026-12-01/It-wasn-t-a-meteor-it-was-Shenzhou-23-coming-home-1Swq7VglX5C/p.html"
+      "date": "2026-12-02",
+      "src": "CGTN·China",
+      "title": "Chinese mainland: DPP lacks sincerity on cross-Strait dialogue",
+      "link": "https://news.cgtn.com/news/2026-12-02/Chinese-mainland-DPP-lacks-sincerity-on-cross-Strait-dialogue-1SxRp6ne3ks/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-01",
-      "src": "CGTN·China",
-      "title": "HKSAR hosts Interpol gathering to strengthen intl. cooperation",
-      "link": "https://news.cgtn.com/news/2026-12-01/HKSAR-hosts-Interpol-gathering-to-strengthen-intl-cooperation-1SuVVMx3pkc/p.html"
+      "date": "2026-11-30",
+      "src": "CGTN·Culture",
+      "title": "Longjing prawns, a taste of Hangzhou",
+      "link": "https://news.cgtn.com/news/2026-11-30/Longjing-prawns-a-taste-of-Hangzhou-1SuF0DUvfvq/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-01",
-      "src": "CGTN·China",
-      "title": "Ski, soak, strike: How Arxan is drawing the world to its snow season",
-      "link": "https://news.cgtn.com/news/2026-12-01/Ski-soak-strike-How-Arxan-is-drawing-the-world-to-its-snow-season-1SwjiGRkhiM/p.html"
+      "date": "2026-11-30",
+      "src": "CGTN·Business",
+      "title": "New 301 tariff will again be in vain",
+      "link": "https://news.cgtn.com/news/2026-11-30/New-301-tariff-will-again-be-in-vain-1SuJFU56mEo/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-11-23",
+      "date": "2026-11-26",
       "src": "CGTN·Culture",
-      "title": "Western-style gates showcase architectural fusion at Beijing temple",
-      "link": "https://news.cgtn.com/news/2026-11-23/Western-style-gates-showcase-architectural-fusion-at-Beijing-temple-1Sj7skp9y5W/p.html"
+      "title": "Following the seasons: The wisdom of Xinjiang's Kazakh herders",
+      "link": "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html"
     },
     {
       "id": "n07",
       "date": "2026-11-22",
-      "src": "CGTN·Travel",
-      "title": "How do migrant caravans cross into Mexico?",
-      "link": "https://newsus.cgtn.com/news/2026-11-22/How-do-migrant-caravans-cross-into-Mexico--1SgvvVyVG7K/p.html"
+      "src": "CGTN·Business",
+      "title": "Shenzhen will be remembered as a historic landmark in APEC history",
+      "link": "https://news.cgtn.com/news/2026-11-22/Shenzhen-will-be-remembered-as-a-historic-landmark-in-APEC-history-1Shbu0oT6qk/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-11-21",
+      "date": "2026-11-20",
       "src": "CGTN·Culture",
-      "title": "China Media Group premieres show about pre-Qin era masters",
-      "link": "https://news.cgtn.com/news/2026-11-21/China-Media-Group-premieres-show-about-pre-Qin-era-masters-1SfLHSuQyFa/p.html"
+      "title": "Two rare pheasants, one unusual encounter!",
+      "link": "https://news.cgtn.com/news/2026-11-20/Two-rare-pheasants-one-unusual-encounter--1ScHPl1Otfa/p.html"
     },
     {
       "id": "n09",
       "date": "2026-11-20",
       "src": "CGTN·Business",
-      "title": "Anthropic's blockbuster IPO tests Wall Street's faith in the AI boom",
-      "link": "https://news.cgtn.com/news/2026-11-20/Anthropic-s-blockbuster-IPO-tests-Wall-Street-s-faith-in-the-AI-boom-1SdtFfj8t44/p.html"
+      "title": "COP31 puts global climate promises to the delivery test",
+      "link": "https://news.cgtn.com/news/2026-11-20/COP31-puts-global-climate-promises-to-the-delivery-test-1SdZEkGFnSU/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-11-19",
-      "src": "CGTN·Business",
-      "title": "China, Russia and US: Global economic share, Asia-Pacific roles",
-      "link": "https://news.cgtn.com/news/2026-11-19/China-Russia-and-US-Global-economic-share-Asia-Pacific-roles-1Sc8DxcAHm0/p.html"
+      "date": "2026-11-17",
+      "src": "CGTN·Travel",
+      "title": "Ambassador Xie Feng urges stronger ties at US-China Hong Kong Forum",
+      "link": "https://newsus.cgtn.com/news/2026-11-17/Ambassador-Xie-Feng-urges-stronger-ties-at-US-China-Hong-Kong-Forum-1S8qQUbHVw4/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-11-11",
+      "date": "2026-11-08",
       "src": "CGTN·Travel",
-      "title": "Renting a bike? Here’s What to Say in Mandarin",
-      "link": "https://news.cgtn.com/news/2026-11-11/Renting-a-bike-Here-s-What-to-Say-in-Mandarin-1RZcehX3EQg/p.html"
+      "title": "From viral TikTok trend to real-life adventure",
+      "link": "https://news.cgtn.com/news/2026-11-08/From-viral-TikTok-trend-to-real-life-adventure-1RSxrV7lY8U/p.html"
     },
     {
       "id": "n12",
-      "date": "2026-11-08",
-      "src": "CGTN·Sports",
-      "title": "China retains women's trampoline team world title in Nanjing",
-      "link": "https://news.cgtn.com/news/2026-11-08/China-retains-women-s-trampoline-team-world-title-in-Nanjing-1RTHJuAjm48/p.html"
+      "date": "2026-11-06",
+      "src": "CGTN·Travel",
+      "title": "How Tongling is protecting the Yangtze River",
+      "link": "https://news.cgtn.com/news/2026-11-06/How-Tongling-is-protecting-the-Yangtze-River-1RQWW76YOhW/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-07",
-      "src": "CGTN·Travel",
-      "title": "Chengdu to launch comedy festival in 2027 to boost cultural tourism",
-      "link": "https://news.cgtn.com/news/2026-11-07/Chengdu-to-launch-comedy-festival-in-2027-to-boost-cultural-tourism-1RSqVmWOXPG/p.html"
+      "date": "2026-10-26",
+      "src": "CGTN·Sports",
+      "title": "Chen Yi crowned in women's singles at table tennis Asian Championships",
+      "link": "https://news.cgtn.com/news/2026-10-26/Chen-Yi-crowned-in-women-s-singles-at-table-tennis-Asian-Championships-1RydnRZWy7C/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-10-24",
+      "date": "2026-10-23",
       "src": "CGTN·Sports",
-      "title": "Baoji Marathon draws 31,000 runners, highlights ancient culture",
-      "link": "https://news.cgtn.com/news/2026-10-24/Baoji-Marathon-draws-31-000-runners-highlights-ancient-culture-1RvD06t6jHG/p.html"
+      "title": "China women clinch wheelchair basketball title at Asian Para Games",
+      "link": "https://news.cgtn.com/news/2026-10-23/China-women-clinch-wheelchair-basketball-title-at-Asian-Para-Games-1RtdfXLKlCo/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-16",
+      "date": "2026-10-12",
       "src": "CGTN·Sports",
-      "title": "Shared love of pickleball draws young Americans and Chinese together",
-      "link": "https://news.cgtn.com/news/2026-10-16/Shared-love-of-pickleball-draws-young-Americans-and-Chinese-together-1RhGZh1Hh8Q/p.html"
+      "title": "China Open draws record crowds, Zheng Qinwen makes history in Beijing",
+      "link": "https://news.cgtn.com/news/2026-10-12/China-Open-draws-record-crowds-Zheng-Qinwen-makes-history-in-Beijing-1RaUH1tyWju/p.html"
     }
   ],
   "readings": [
