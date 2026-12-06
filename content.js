@@ -5,24 +5,24 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "src": "CGTN·China",
-      "title": "The world's fastest high-speed train completes design finalization",
-      "link": "https://news.cgtn.com/news/2026-12-05/The-world-s-fastest-high-speed-train-completes-design-finalization-1SCw3msl2Zq/p.html"
+      "title": "What can be done to stop Asian hate in the US?",
+      "link": "https://newsus.cgtn.com/news/2026-12-06/What-can-be-done-to-stop-Asian-hate-in-the-US--1SE3112NWog/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "src": "CGTN·China",
-      "title": "North China leopard mom and cubs caught on camera",
-      "link": "https://news.cgtn.com/news/2026-12-04/North-China-leopard-mom-and-cubs-caught-on-camera-1SB7wAcYi8E/p.html"
+      "title": "Wang Yi says China-Luxembourg cooperation has been solidly promoted",
+      "link": "https://news.cgtn.com/news/2026-12-03/Wang-Yi-says-China-Luxembourg-cooperation-has-been-solidly-promoted-1SzKgbJ4kHS/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "src": "CGTN·China",
-      "title": "Chinese mainland: DPP lacks sincerity on cross-Strait dialogue",
-      "link": "https://news.cgtn.com/news/2026-12-02/Chinese-mainland-DPP-lacks-sincerity-on-cross-Strait-dialogue-1SxRp6ne3ks/p.html"
+      "title": "China's Kuaizhou-11 rocket launches space experiment complex",
+      "link": "https://news.cgtn.com/news/2026-12-03/China-s-Kuaizhou-11-rocket-launches-space-experiment-complex-1SzO5VU35CM/p.html"
     },
     {
       "id": "n04",
