@@ -5,59 +5,59 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-06",
-      "src": "CGTN·Sports",
-      "title": "Chinese swimmers set four new Asian records at Short Course Worlds",
-      "link": "https://news.cgtn.com/news/2026-12-06/Chinese-swimmers-set-four-new-Asian-records-at-Short-Course-Worlds-1SEdbnm4ppK/p.html"
+      "date": "2026-12-07",
+      "src": "CGTN·Culture",
+      "title": "HIIFF 2026: Locarno artistic director sees vitality in Chinese cinema",
+      "link": "https://news.cgtn.com/news/2026-12-07/HIIFF-2026-Locarno-artistic-director-sees-vitality-in-Chinese-cinema-1SFVpydfUeA/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-06",
-      "src": "CGTN·Culture",
-      "title": "Global video media forum opens in central China",
-      "link": "https://news.cgtn.com/news/2026-12-06/Global-video-media-forum-opens-in-central-China-1SEoSiTW4lW/p.html"
-    },
-    {
-      "id": "n03",
-      "date": "2026-12-06",
-      "src": "CGTN·Travel",
-      "title": "Living cultural system behind Chinese food in ancient times",
-      "link": "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html"
-    },
-    {
-      "id": "n04",
       "date": "2026-12-06",
       "src": "CGTN·Business",
       "title": "Kenya's UFAA holds billions in unclaimed assets",
       "link": "https://newsaf.cgtn.com/news/2026-12-06/Kenya-s-UFAA-holds-billions-in-unclaimed-assets-1SEDvQKtGeY/p.html"
     },
     {
-      "id": "n05",
+      "id": "n03",
       "date": "2026-12-06",
       "src": "CGTN·China",
       "title": "Type 055 destroyer named 'Zhuhai' to open at Airshow China",
       "link": "https://news.cgtn.com/news/2026-12-06/Type-055-destroyer-to-open-at-Airshow-China-named-Zhuhai--1SEuNa2YNGg/p.html"
     },
     {
-      "id": "n06",
+      "id": "n04",
       "date": "2026-12-06",
       "src": "CGTN·China",
       "title": "South African researcher urges G20 to address global development gaps",
       "link": "https://news.cgtn.com/news/2026-12-06/South-African-researcher-urges-G20-to-address-global-development-gaps-1SEzlWSLbyM/p.html"
     },
     {
-      "id": "n07",
+      "id": "n05",
+      "date": "2026-12-05",
+      "src": "CGTN·Sports",
+      "title": "China clinch Yongchuan title with dominant win over Malawi",
+      "link": "https://news.cgtn.com/news/2026-12-05/China-clinch-Yongchuan-title-with-dominant-win-over-Malawi-1SCyiAR0shy/p.html"
+    },
+    {
+      "id": "n06",
       "date": "2026-12-04",
       "src": "CGTN·China",
       "title": "German foreign minister to visit China",
       "link": "https://news.cgtn.com/news/2026-12-04/German-foreign-minister-to-visit-China-1SBhgFi6wms/p.html"
     },
     {
+      "id": "n07",
+      "date": "2026-12-02",
+      "src": "CGTN·Travel",
+      "title": "Huangshan in the mist: A different kind of wonder",
+      "link": "https://news.cgtn.com/news/2026-12-02/Huangshan-in-the-mist-A-different-kind-of-wonder-1RZez4jiJqw/p.html"
+    },
+    {
       "id": "n08",
-      "date": "2026-12-01",
+      "date": "2026-11-30",
       "src": "CGTN·Culture",
-      "title": "Wensi tofu soup: A delicate showcase of Huaiyang cuisine",
-      "link": "https://news.cgtn.com/news/2026-12-01/Wensi-tofu-soup-A-delicate-showcase-of-Huaiyang-cuisine-1Swh6k1T7SU/p.html"
+      "title": "Cultural event marking 55 years of China-Türkiye ties held in Istanbul",
+      "link": "https://news.cgtn.com/news/2026-11-30/Cultural-event-marking-55-years-of-China-T-rkiye-ties-held-in-Istanbul-1SuHQt5gxMI/p.html"
     },
     {
       "id": "n09",
@@ -68,10 +68,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "src": "CGTN·Culture",
-      "title": "Lhasa's Old Streets and New Vibes, a Mix of Colors",
-      "link": "https://news.cgtn.com/news/2026-11-25/Lhasa-s-Old-Streets-and-New-Vibes-a-Mix-of-Colors--1SkJef0xJuM/p.html"
+      "title": "Following the seasons: The wisdom of Xinjiang's Kazakh herders",
+      "link": "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html"
     },
     {
       "id": "n11",
@@ -82,31 +82,31 @@ window.CET_CONTENT = {
     },
     {
       "id": "n12",
-      "date": "2026-11-19",
+      "date": "2026-11-10",
       "src": "CGTN·Travel",
-      "title": "Goitered gazelles roam the Xinjiang Gobi",
-      "link": "https://news.cgtn.com/news/2026-11-19/Goitered-gazelles-roam-the-Xinjiang-Gobi-1SceC9kkPPq/p.html"
+      "title": "INTERPOL operation nets 262 arrests in migrant smuggling crackdown",
+      "link": "https://newsaf.cgtn.com/news/2026-11-10/INTERPOL-operation-nets-262-arrests-in-migrant-smuggling-crackdown-1RXEsb3YCD6/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-11",
+      "date": "2026-11-06",
       "src": "CGTN·Travel",
-      "title": "Renting a bike? Here’s What to Say in Mandarin",
-      "link": "https://news.cgtn.com/news/2026-11-11/Renting-a-bike-Here-s-What-to-Say-in-Mandarin-1RZcehX3EQg/p.html"
+      "title": "Military attaché moved by stories of China's female Red Army soldiers",
+      "link": "https://news.cgtn.com/news/2026-11-06/Military-attach-moved-by-stories-of-China-s-female-Red-Army-soldiers-1RQCZT8Y9tm/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-01",
+      "date": "2026-11-05",
       "src": "CGTN·Sports",
-      "title": "Xi's special envoy attends opening ceremony of 4th Youth Olympic Games",
-      "link": "https://news.cgtn.com/news/2026-11-01/Xi-s-special-envoy-attends-opening-ceremony-of-4th-Youth-Olympic-Games-1RIxwbKqre0/p.html"
+      "title": "Sheng Lihao, Wang Zifei retain title at ISSF World Championships",
+      "link": "https://news.cgtn.com/news/2026-11-05/Sheng-Lihao-Wang-Zifei-retain-title-at-ISSF-World-Championships-1ROJnZ73KlW/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-24",
+      "date": "2026-10-23",
       "src": "CGTN·Sports",
-      "title": "Baoji Marathon draws 31,000 runners, highlights ancient culture",
-      "link": "https://news.cgtn.com/news/2026-10-24/Baoji-Marathon-draws-31-000-runners-highlights-ancient-culture-1RvD06t6jHG/p.html"
+      "title": "China women clinch wheelchair basketball title at Asian Para Games",
+      "link": "https://news.cgtn.com/news/2026-10-23/China-women-clinch-wheelchair-basketball-title-at-Asian-Para-Games-1RtdfXLKlCo/p.html"
     }
   ],
   "readings": [
