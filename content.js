@@ -27,44 +27,44 @@ window.CET_CONTENT = {
     {
       "id": "n04",
       "date": "2026-12-06",
-      "src": "CGTN·China",
-      "title": "What can be done to stop Asian hate in the US?",
-      "link": "https://newsus.cgtn.com/news/2026-12-06/What-can-be-done-to-stop-Asian-hate-in-the-US--1SE3112NWog/p.html"
+      "src": "CGTN·Business",
+      "title": "Kenya's UFAA holds billions in unclaimed assets",
+      "link": "https://newsaf.cgtn.com/news/2026-12-06/Kenya-s-UFAA-holds-billions-in-unclaimed-assets-1SEDvQKtGeY/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-03",
+      "date": "2026-12-06",
       "src": "CGTN·China",
-      "title": "Wang Yi says China-Luxembourg cooperation has been solidly promoted",
-      "link": "https://news.cgtn.com/news/2026-12-03/Wang-Yi-says-China-Luxembourg-cooperation-has-been-solidly-promoted-1SzKgbJ4kHS/p.html"
+      "title": "Type 055 destroyer named 'Zhuhai' to open at Airshow China",
+      "link": "https://news.cgtn.com/news/2026-12-06/Type-055-destroyer-to-open-at-Airshow-China-named-Zhuhai--1SEuNa2YNGg/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-03",
+      "date": "2026-12-06",
       "src": "CGTN·China",
-      "title": "China's Kuaizhou-11 rocket launches space experiment complex",
-      "link": "https://news.cgtn.com/news/2026-12-03/China-s-Kuaizhou-11-rocket-launches-space-experiment-complex-1SzO5VU35CM/p.html"
+      "title": "South African researcher urges G20 to address global development gaps",
+      "link": "https://news.cgtn.com/news/2026-12-06/South-African-researcher-urges-G20-to-address-global-development-gaps-1SEzlWSLbyM/p.html"
     },
     {
       "id": "n07",
+      "date": "2026-12-04",
+      "src": "CGTN·China",
+      "title": "German foreign minister to visit China",
+      "link": "https://news.cgtn.com/news/2026-12-04/German-foreign-minister-to-visit-China-1SBhgFi6wms/p.html"
+    },
+    {
+      "id": "n08",
       "date": "2026-12-01",
       "src": "CGTN·Culture",
       "title": "Wensi tofu soup: A delicate showcase of Huaiyang cuisine",
       "link": "https://news.cgtn.com/news/2026-12-01/Wensi-tofu-soup-A-delicate-showcase-of-Huaiyang-cuisine-1Swh6k1T7SU/p.html"
     },
     {
-      "id": "n08",
-      "date": "2026-12-01",
-      "src": "CGTN·Business",
-      "title": "Shared benefits help local communities to work together",
-      "link": "https://news.cgtn.com/news/2026-12-01/Shared-benefits-help-local-communities-to-work-together-1Swnyuttti8/p.html"
-    },
-    {
       "id": "n09",
-      "date": "2026-12-01",
+      "date": "2026-11-30",
       "src": "CGTN·Business",
-      "title": "Commerce ministry 'firmly opposes' US business advisory on China",
-      "link": "https://news.cgtn.com/news/2026-12-01/Chinese-commerce-ministry-firmly-opposes-US-business-advisory-on-China-1SwKUmKhQHK/p.html"
+      "title": "New 301 tariff will again be in vain",
+      "link": "https://news.cgtn.com/news/2026-11-30/New-301-tariff-will-again-be-in-vain-1SuJFU56mEo/p.html"
     },
     {
       "id": "n10",
@@ -75,10 +75,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n11",
-      "date": "2026-11-23",
+      "date": "2026-11-22",
       "src": "CGTN·Business",
-      "title": "Canadian journalist: Chinese modernization benefits the world",
-      "link": "https://news.cgtn.com/news/2026-11-23/Canadian-journalist-Chinese-modernization-benefits-the-world-1Sj1oS0VnNe/p.html"
+      "title": "China rolls out policy package to stabilize market and expectations",
+      "link": "https://news.cgtn.com/news/2026-11-22/China-rolls-out-policy-package-to-stabilize-market-and-expectations-1ShDFzCbgqc/p.html"
     },
     {
       "id": "n12",
