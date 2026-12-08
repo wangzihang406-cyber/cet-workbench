@@ -1,14 +1,14 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
 "news": [
     {
       "id": "n01",
       "date": "2026-12-07",
       "src": "CGTN·Culture",
-      "title": "HIIFF 2026: Locarno artistic director sees vitality in Chinese cinema",
-      "link": "https://news.cgtn.com/news/2026-12-07/HIIFF-2026-Locarno-artistic-director-sees-vitality-in-Chinese-cinema-1SFVpydfUeA/p.html"
+      "title": "Artists, traditional arts masters honored for Asia-Pacific exchange",
+      "link": "https://news.cgtn.com/news/2026-12-07/Artists-traditional-arts-masters-honored-for-Asia-Pacific-exchange-1SGiAguR9EQ/p.html"
     },
     {
       "id": "n02",
@@ -34,9 +34,9 @@ window.CET_CONTENT = {
     {
       "id": "n05",
       "date": "2026-12-05",
-      "src": "CGTN·Sports",
-      "title": "China clinch Yongchuan title with dominant win over Malawi",
-      "link": "https://news.cgtn.com/news/2026-12-05/China-clinch-Yongchuan-title-with-dominant-win-over-Malawi-1SCyiAR0shy/p.html"
+      "src": "CGTN·Culture",
+      "title": "The Queen's Sword: A 3,000-year-old vision of home, state and peace",
+      "link": "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-A-3-000-year-old-vision-of-home-state-and-peace-1SCXHJcSI3C/p.html"
     },
     {
       "id": "n06",
@@ -47,10 +47,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n07",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "src": "CGTN·Travel",
-      "title": "Huangshan in the mist: A different kind of wonder",
-      "link": "https://news.cgtn.com/news/2026-12-02/Huangshan-in-the-mist-A-different-kind-of-wonder-1RZez4jiJqw/p.html"
+      "title": "In Chengkan, a 600-year-old fish lantern parade lives on",
+      "link": "https://news.cgtn.com/news/2026-12-03/In-Chengkan-a-600-year-old-fish-lantern-parade-lives-on-1SzdLgmrjgc/p.html"
     },
     {
       "id": "n08",
@@ -62,51 +62,51 @@ window.CET_CONTENT = {
     {
       "id": "n09",
       "date": "2026-11-30",
-      "src": "CGTN·Culture",
-      "title": "Cultural event marking 55 years of China-Türkiye ties held in Istanbul",
-      "link": "https://news.cgtn.com/news/2026-11-30/Cultural-event-marking-55-years-of-China-T-rkiye-ties-held-in-Istanbul-1SuHQt5gxMI/p.html"
+      "src": "CGTN·Sports",
+      "title": "China loses overtime thriller to Lebanon in FIBA World Cup qualifying",
+      "link": "https://news.cgtn.com/news/2026-11-30/China-loses-overtime-thriller-to-Lebanon-in-FIBA-World-Cup-qualifying-1Suj4ne5cnC/p.html"
     },
     {
       "id": "n10",
       "date": "2026-11-26",
       "src": "CGTN·Culture",
-      "title": "Following the seasons: The wisdom of Xinjiang's Kazakh herders",
-      "link": "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html"
+      "title": "Squirrel Fish, the sweet-sour crown of Suzhou cuisine",
+      "link": "https://news.cgtn.com/news/2026-11-26/Squirrel-Fish-the-sweet-sour-crown-of-Suzhou-cuisine-1So0siYwRnq/p.html"
     },
     {
       "id": "n11",
+      "date": "2026-11-25",
+      "src": "CGTN·Travel",
+      "title": "Floral headdress trend brings new life to historic fishing village",
+      "link": "https://news.cgtn.com/news/2026-11-25/Floral-headdress-trend-brings-new-life-to-historic-fishing-village-1SmncVzrhkI/p.html"
+    },
+    {
+      "id": "n12",
       "date": "2026-11-23",
       "src": "CGTN·Business",
       "title": "EU Chamber in China: China-EU dialogue needs tangible results",
       "link": "https://news.cgtn.com/news/2026-11-23/EU-Chamber-in-China-China-EU-dialogue-needs-tangible-results-1SjbMaUqW1G/p.html"
     },
     {
-      "id": "n12",
-      "date": "2026-11-10",
-      "src": "CGTN·Travel",
-      "title": "INTERPOL operation nets 262 arrests in migrant smuggling crackdown",
-      "link": "https://newsaf.cgtn.com/news/2026-11-10/INTERPOL-operation-nets-262-arrests-in-migrant-smuggling-crackdown-1RXEsb3YCD6/p.html"
-    },
-    {
       "id": "n13",
-      "date": "2026-11-06",
-      "src": "CGTN·Travel",
-      "title": "Military attaché moved by stories of China's female Red Army soldiers",
-      "link": "https://news.cgtn.com/news/2026-11-06/Military-attach-moved-by-stories-of-China-s-female-Red-Army-soldiers-1RQCZT8Y9tm/p.html"
+      "date": "2026-11-14",
+      "src": "CGTN·Sports",
+      "title": "Dakar 2026 closes as Africa's historic first Olympic event ends",
+      "link": "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-05",
-      "src": "CGTN·Sports",
-      "title": "Sheng Lihao, Wang Zifei retain title at ISSF World Championships",
-      "link": "https://news.cgtn.com/news/2026-11-05/Sheng-Lihao-Wang-Zifei-retain-title-at-ISSF-World-Championships-1ROJnZ73KlW/p.html"
+      "date": "2026-11-07",
+      "src": "CGTN·Travel",
+      "title": "What global mayors want to learn from manufacturing powerhouse Ningbo",
+      "link": "https://news.cgtn.com/news/2026-11-07/What-global-mayors-want-to-learn-from-manufacturing-powerhouse-Ningbo-1RSx3TM3Fxm/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-23",
+      "date": "2026-10-17",
       "src": "CGTN·Sports",
-      "title": "China women clinch wheelchair basketball title at Asian Para Games",
-      "link": "https://news.cgtn.com/news/2026-10-23/China-women-clinch-wheelchair-basketball-title-at-Asian-Para-Games-1RtdfXLKlCo/p.html"
+      "title": "Shanghai Sharks rout Shenzhen Leopards 102-68 as Russell scores 21",
+      "link": "https://news.cgtn.com/news/2026-10-17/Shanghai-Sharks-rout-Shenzhen-Leopards-102-68-as-Russell-scores-21-1Rjc9oyETu0/p.html"
     }
   ],
   "readings": [
