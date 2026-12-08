@@ -1,7 +1,7 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
 "news": [
     {
       "id": "n01",
@@ -12,24 +12,24 @@ window.CET_CONTENT = {
     },
     {
       "id": "n02",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "src": "CGTN·Business",
-      "title": "Kenya's UFAA holds billions in unclaimed assets",
-      "link": "https://newsaf.cgtn.com/news/2026-12-06/Kenya-s-UFAA-holds-billions-in-unclaimed-assets-1SEDvQKtGeY/p.html"
+      "title": "China's growing service sector reflects an evolving economy",
+      "link": "https://news.cgtn.com/news/2026-12-07/China-s-growing-service-sector-reflects-an-evolving-economy-1SGnwCPxuZq/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "src": "CGTN·China",
-      "title": "Type 055 destroyer named 'Zhuhai' to open at Airshow China",
-      "link": "https://news.cgtn.com/news/2026-12-06/Type-055-destroyer-to-open-at-Airshow-China-named-Zhuhai--1SEuNa2YNGg/p.html"
+      "title": "Chinese, Pakistani workers team up along the Indus River",
+      "link": "https://news.cgtn.com/news/2026-12-07/Chinese-and-Pakistani-workers-team-up-along-the-Indus-1SGglBZ1HSo/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "src": "CGTN·China",
-      "title": "South African researcher urges G20 to address global development gaps",
-      "link": "https://news.cgtn.com/news/2026-12-06/South-African-researcher-urges-G20-to-address-global-development-gaps-1SEzlWSLbyM/p.html"
+      "title": "CMG, IOC sign new cooperation agreement for 2028 Olympics",
+      "link": "https://news.cgtn.com/news/2026-12-07/CMG-IOC-sign-new-cooperation-agreement-for-2028-Olympics-1SGleidjrAA/p.html"
     },
     {
       "id": "n05",
@@ -40,10 +40,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n06",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "src": "CGTN·China",
-      "title": "German foreign minister to visit China",
-      "link": "https://news.cgtn.com/news/2026-12-04/German-foreign-minister-to-visit-China-1SBhgFi6wms/p.html"
+      "title": "Global video media forum calls for AI cooperation, shared growth",
+      "link": "https://news.cgtn.com/news/2026-12-05/Global-video-media-forum-calls-for-AI-cooperation-shared-growth-1SDjXzFuWEE/p.html"
     },
     {
       "id": "n07",
@@ -54,17 +54,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n08",
-      "date": "2026-11-30",
-      "src": "CGTN·Culture",
-      "title": "Cultural event marking 55 years of China-Türkiye ties held in Istanbul",
-      "link": "https://news.cgtn.com/news/2026-11-30/Cultural-event-marking-55-years-of-China-T-rkiye-ties-held-in-Istanbul-1SuHQt5gxMI/p.html"
+      "date": "2026-12-01",
+      "src": "CGTN·Business",
+      "title": "Commerce ministry 'firmly opposes' US business advisory on China",
+      "link": "https://news.cgtn.com/news/2026-12-01/Chinese-commerce-ministry-firmly-opposes-US-business-advisory-on-China-1SwKUmKhQHK/p.html"
     },
     {
       "id": "n09",
       "date": "2026-11-30",
-      "src": "CGTN·Business",
-      "title": "New 301 tariff will again be in vain",
-      "link": "https://news.cgtn.com/news/2026-11-30/New-301-tariff-will-again-be-in-vain-1SuJFU56mEo/p.html"
+      "src": "CGTN·Culture",
+      "title": "Cultural event marking 55 years of China-Türkiye ties held in Istanbul",
+      "link": "https://news.cgtn.com/news/2026-11-30/Cultural-event-marking-55-years-of-China-T-rkiye-ties-held-in-Istanbul-1SuHQt5gxMI/p.html"
     },
     {
       "id": "n10",
@@ -75,10 +75,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n11",
-      "date": "2026-11-22",
+      "date": "2026-11-23",
       "src": "CGTN·Business",
-      "title": "China rolls out policy package to stabilize market and expectations",
-      "link": "https://news.cgtn.com/news/2026-11-22/China-rolls-out-policy-package-to-stabilize-market-and-expectations-1ShDFzCbgqc/p.html"
+      "title": "EU Chamber in China: China-EU dialogue needs tangible results",
+      "link": "https://news.cgtn.com/news/2026-11-23/EU-Chamber-in-China-China-EU-dialogue-needs-tangible-results-1SjbMaUqW1G/p.html"
     },
     {
       "id": "n12",
