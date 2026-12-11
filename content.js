@@ -1,112 +1,112 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-10",
-      "src": "CGTN·China",
-      "title": "Despite tariffs, Chinese EVs still making their way onto US roads",
-      "link": "https://newsus.cgtn.com/news/2026-12-10/Despite-tariffs-Chinese-EVs-still-making-their-way-onto-US-roads-1SKb2gADVhS/p.html"
+      "date": "2026-12-11",
+      "src": "CGTN·Culture",
+      "title": "A classic Kunqu reimagined for the modern stage",
+      "link": "https://news.cgtn.com/news/2026-12-11/A-classic-Kunqu-reimagined-for-the-modern-stage-1SMEw2DzYly/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "src": "CGTN·Business",
-      "title": "South Africa's first zero-tariff fresh cherries enter Chinese market",
-      "link": "https://news.cgtn.com/news/2026-12-09/South-Africa-s-first-zero-tariff-fresh-cherries-enter-Chinese-market-1SJk6NB7H4A/p.html"
+      "title": "China to monitor EU's restrictive trade tools, safeguard interests",
+      "link": "https://news.cgtn.com/news/2026-12-11/China-to-monitor-EU-s-restrictive-trade-tools-safeguard-interests-1SMirVcdr3y/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "src": "CGTN·China",
-      "title": "Mainland criticizes Taiwan regional leader's defense buildup remarks",
-      "link": "https://news.cgtn.com/news/2026-12-09/Mainland-criticizes-Taiwan-regional-leader-s-defense-buildup-remarks-1SJotDFOafm/p.html"
+      "title": "PLA’s Bayi aerobatic team dazzles at Airshow China",
+      "link": "https://newsus.cgtn.com/news/2026-12-11/PLA-s-Bayi-aerobatic-team-dazzles-at-Airshow-China-1SMfukOP5ok/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-09",
-      "src": "CGTN·China",
-      "title": "BRICS forum in Xiamen highlights cooperation, shared development",
-      "link": "https://news.cgtn.com/news/2026-12-09/BRICS-forum-in-Xiamen-highlights-cooperation-shared-development-1SJo9mLIBuo/p.html"
+      "date": "2026-12-10",
+      "src": "CGTN·Travel",
+      "title": "Plateau villages in Xigaze bask in gentle morning light",
+      "link": "https://news.cgtn.com/news/2026-12-10/Plateau-villages-in-Xigaze-bask-in-gentle-morning-light-1SLe82e9bnG/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-07",
-      "src": "CGTN·Culture",
-      "title": "Tashi Nutsong’s Sun-filled Journey Home from School",
-      "link": "https://news.cgtn.com/news/2026-12-07/Tashi-Nutsong-s-Sun-filled-Journey-Home-from-School-1SGqjAGY4Ja/p.html"
+      "date": "2026-12-10",
+      "src": "CGTN·Business",
+      "title": "China's trade surges, tariffs plunge 25 years after WTO entry",
+      "link": "https://news.cgtn.com/news/2026-12-10/China-holds-press-conference-marking-25th-anniversary-of-WTO-accession-1SKFaalVM9a/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-06",
-      "src": "CGTN·Travel",
-      "title": "Living cultural system behind Chinese food in ancient times",
-      "link": "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html"
+      "date": "2026-12-10",
+      "src": "CGTN·China",
+      "title": "Filmmaker Bingham Bryant on 'Mirage' and Chinese cinema",
+      "link": "https://news.cgtn.com/news/2026-12-10/Filmmaker-Bingham-Bryant-on-Mirage-and-Chinese-cinema-1SL3A5qFoL6/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-05",
-      "src": "CGTN·Culture",
-      "title": "The Queen’s Sword: No world beyond our own",
-      "link": "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-No-world-beyond-our-own-1SCWVdAleMM/p.html"
+      "date": "2026-12-10",
+      "src": "CGTN·China",
+      "title": "Cinematic journeys: China's year-end slate and global film outreach",
+      "link": "https://news.cgtn.com/news/2026-12-10/Cinematic-journeys-China-s-year-end-slate-and-global-film-outreach-1SL7RQRznCU/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-12-04",
-      "src": "CGTN·Business",
-      "title": "OECD lifts 2026 China growth forecast to 4.6%",
-      "link": "https://news.cgtn.com/news/2026-12-04/news-1SBpHY5S8Mw/p.html"
+      "date": "2026-12-09",
+      "src": "CGTN·Sports",
+      "title": "China drawn with Iran, Tajikistan, Malaysia at 2027 AFC U20 Asian Cup",
+      "link": "https://news.cgtn.com/news/2026-12-09/China-drawn-with-Iran-Tajikistan-Malaysia-at-2027-AFC-U20-Asian-Cup-1SJao4n2pgs/p.html"
     },
     {
       "id": "n09",
-      "date": "2026-12-03",
-      "src": "CGTN·Business",
-      "title": "A trade corridor: How China-Laos rail reshapes regional trade",
-      "link": "https://news.cgtn.com/news/2026-12-03/A-corridor-How-a-railway-is-rewiring-China-Laos-trade-and-beyond-1SzzD9RpmJq/p.html"
+      "date": "2026-12-07",
+      "src": "CGTN·Culture",
+      "title": "Blue carpet, global voices: Hainan film festival opens",
+      "link": "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-12-01",
-      "src": "CGTN·Culture",
-      "title": "Chinese cuisine entering UNESCO's Intangible Cultural Heritage List",
-      "link": "https://news.cgtn.com/news/2026-12-01/Chinese-cuisine-entering-UNESCO-s-Intangible-Cultural-Heritage-List-1Swn3FsufAs/p.html"
+      "date": "2026-12-06",
+      "src": "CGTN·Travel",
+      "title": "A millennia-long legacy: Bronze inscriptions and modern craftsmanship",
+      "link": "https://news.cgtn.com/news/2026-12-06/This-is-Baoji-Where-ancient-history-meets-modern-vitality-1SEOhQ5ZNXa/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-11-26",
-      "src": "CGTN·Travel",
-      "title": "Thanksgiving travel rush amid flight disruptions",
-      "link": "https://newsus.cgtn.com/news/2026-11-26/Thanksgiving-travel-rush-amid-flight-disruptions-1SlReMtm0pi/p.html"
+      "date": "2026-12-04",
+      "src": "CGTN·Business",
+      "title": "Energy expert: China helps ease pressure on global oil prices",
+      "link": "https://news.cgtn.com/news/2026-12-04/Energy-expert-China-helps-ease-pressure-on-global-oil-prices-1SBns6m3CM0/p.html"
     },
     {
       "id": "n12",
-      "date": "2026-11-22",
-      "src": "CGTN·Sports",
-      "title": "Hong Kong Bulls and Jiangxi Daqian pull off CBA Club Cup upsets",
-      "link": "https://news.cgtn.com/news/2026-11-22/Hong-Kong-Bulls-and-Jiangxi-Daqian-pull-off-CBA-Club-Cup-upsets-1SgZuoeY4da/p.html"
+      "date": "2026-12-02",
+      "src": "CGTN·Culture",
+      "title": "Around the Chinese table",
+      "link": "https://news.cgtn.com/news/2026-12-02/Around-the-Chinese-table-1Sy1HJ5RumI/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-15",
+      "date": "2026-11-17",
       "src": "CGTN·Travel",
-      "title": "Inside Suzhou: Where history meets modern charm",
-      "link": "https://news.cgtn.com/news/2026-11-15/Inside-Suzhou-Where-history-meets-modern-charm-1S5O7vPnWQE/p.html"
+      "title": "Ambassador Xie Feng urges stronger ties at US-China Hong Kong Forum",
+      "link": "https://newsus.cgtn.com/news/2026-11-17/Ambassador-Xie-Feng-urges-stronger-ties-at-US-China-Hong-Kong-Forum-1S8qQUbHVw4/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-08",
+      "date": "2026-11-15",
       "src": "CGTN·Sports",
-      "title": "China's Liao sweeps women's 86kg gold medals, breaks two world records",
-      "link": "https://news.cgtn.com/news/2026-11-08/China-s-Liao-sweeps-women-s-86kg-gold-medals-breaks-two-world-records-1RTGV4B2DTi/p.html"
+      "title": "Ning, Lian strike gold for China at Speed Skating World Cup in Beijing",
+      "link": "https://news.cgtn.com/news/2026-11-15/Ning-Lian-strike-gold-for-China-at-Speed-Skating-World-Cup-in-Beijing-1S5kuLkz7Ta/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-20",
+      "date": "2026-10-23",
       "src": "CGTN·Sports",
-      "title": "China off to flying start as Cui wins first gold at Asian Para Games",
-      "link": "https://news.cgtn.com/news/2026-10-20/China-off-to-flying-start-as-Cui-wins-first-gold-at-Asian-Para-Games-1Rogsl5mDL2/p.html"
+      "title": "China retain men's team crown at table tennis Asian Championships",
+      "link": "https://news.cgtn.com/news/2026-10-23/China-retain-men-s-team-crown-at-table-tennis-Asian-Championships--1RtdlbtQcy4/p.html"
     }
   ],
   "readings": [
