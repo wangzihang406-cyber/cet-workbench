@@ -1,7 +1,7 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
 "news": [
     {
       "id": "n01",
@@ -35,8 +35,8 @@ window.CET_CONTENT = {
       "id": "n05",
       "date": "2026-12-07",
       "src": "CGTN·Culture",
-      "title": "Around the world in one afternoon: Beijing World Park",
-      "link": "https://news.cgtn.com/news/2026-12-07/Around-the-world-in-one-afternoon-Beijing-World-Park-1SGcmGDKLu0/p.html"
+      "title": "Tashi Nutsong’s Sun-filled Journey Home from School",
+      "link": "https://news.cgtn.com/news/2026-12-07/Tashi-Nutsong-s-Sun-filled-Journey-Home-from-School-1SGqjAGY4Ja/p.html"
     },
     {
       "id": "n06",
@@ -49,8 +49,8 @@ window.CET_CONTENT = {
       "id": "n07",
       "date": "2026-12-05",
       "src": "CGTN·Culture",
-      "title": "A taste of Quanzhou's heritage",
-      "link": "https://news.cgtn.com/news/2026-12-05/A-taste-of-Quanzhou-s-heritage-1SCwXiXcA7K/p.html"
+      "title": "The Queen’s Sword: No world beyond our own",
+      "link": "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-No-world-beyond-our-own-1SCWVdAleMM/p.html"
     },
     {
       "id": "n08",
@@ -68,10 +68,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
-      "date": "2026-11-27",
+      "date": "2026-12-01",
       "src": "CGTN·Culture",
-      "title": "The Chinese dish likely behind Trump's 'beautiful hat' comment",
-      "link": "https://news.cgtn.com/news/2026-11-27/The-Chinese-dish-likely-behind-Trump-s-beautiful-hat-comment-1SpAKodXBoA/p.html"
+      "title": "Chinese cuisine entering UNESCO's Intangible Cultural Heritage List",
+      "link": "https://news.cgtn.com/news/2026-12-01/Chinese-cuisine-entering-UNESCO-s-Intangible-Cultural-Heritage-List-1Swn3FsufAs/p.html"
     },
     {
       "id": "n11",
