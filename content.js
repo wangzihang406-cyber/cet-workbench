@@ -7,106 +7,106 @@ window.CET_CONTENT = {
       "id": "n01",
       "date": "2026-12-11",
       "src": "CGTN·Culture",
-      "title": "A classic Kunqu reimagined for the modern stage",
-      "link": "https://news.cgtn.com/news/2026-12-11/A-classic-Kunqu-reimagined-for-the-modern-stage-1SMEw2DzYly/p.html"
+      "title": "Qinghai-Hainan film ties: New cross-regional model at HIIFF",
+      "link": "https://news.cgtn.com/news/2026-12-11/Qinghai-Hainan-film-ties-New-cross-regional-model-at-HIIFF-1SMZgjPg9xe/p.html"
     },
     {
       "id": "n02",
       "date": "2026-12-11",
       "src": "CGTN·Business",
-      "title": "China to monitor EU's restrictive trade tools, safeguard interests",
-      "link": "https://news.cgtn.com/news/2026-12-11/China-to-monitor-EU-s-restrictive-trade-tools-safeguard-interests-1SMirVcdr3y/p.html"
+      "title": "Coffee is the G20's test case",
+      "link": "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html"
     },
     {
       "id": "n03",
       "date": "2026-12-11",
-      "src": "CGTN·China",
-      "title": "PLA’s Bayi aerobatic team dazzles at Airshow China",
-      "link": "https://newsus.cgtn.com/news/2026-12-11/PLA-s-Bayi-aerobatic-team-dazzles-at-Airshow-China-1SMfukOP5ok/p.html"
+      "src": "CGTN·Business",
+      "title": "UCLG: Local issues can also find mention at big summits",
+      "link": "https://news.cgtn.com/news/2026-12-11/UCLG-Local-issues-can-also-find-mention-at-big-summits-1SN44iuWUOQ/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-10",
-      "src": "CGTN·Travel",
-      "title": "Plateau villages in Xigaze bask in gentle morning light",
-      "link": "https://news.cgtn.com/news/2026-12-10/Plateau-villages-in-Xigaze-bask-in-gentle-morning-light-1SLe82e9bnG/p.html"
+      "date": "2026-12-11",
+      "src": "CGTN·China",
+      "title": "China congratulates Israel on formation of new government",
+      "link": "https://news.cgtn.com/news/2026-12-11/China-congratulates-Israel-on-formation-of-new-government-1SMS5ZHWDok/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-10",
-      "src": "CGTN·Business",
-      "title": "China's trade surges, tariffs plunge 25 years after WTO entry",
-      "link": "https://news.cgtn.com/news/2026-12-10/China-holds-press-conference-marking-25th-anniversary-of-WTO-accession-1SKFaalVM9a/p.html"
+      "date": "2026-12-11",
+      "src": "CGTN·China",
+      "title": "Chinese premier chairs State Council executive meeting",
+      "link": "https://news.cgtn.com/news/2026-12-11/Chinese-premier-chairs-State-Council-executive-meeting-1SNcADcbHoY/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "src": "CGTN·China",
-      "title": "Filmmaker Bingham Bryant on 'Mirage' and Chinese cinema",
-      "link": "https://news.cgtn.com/news/2026-12-10/Filmmaker-Bingham-Bryant-on-Mirage-and-Chinese-cinema-1SL3A5qFoL6/p.html"
+      "title": "China's AI blackboard bridges digital divide",
+      "link": "https://news.cgtn.com/news/2026-12-11/China-s-AI-blackboard-bridges-digital-divide-1SLAtclRO3m/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-10",
-      "src": "CGTN·China",
-      "title": "Cinematic journeys: China's year-end slate and global film outreach",
-      "link": "https://news.cgtn.com/news/2026-12-10/Cinematic-journeys-China-s-year-end-slate-and-global-film-outreach-1SL7RQRznCU/p.html"
+      "date": "2026-12-09",
+      "src": "CGTN·Travel",
+      "title": "Brilliant fish and dragon dance",
+      "link": "https://news.cgtn.com/news/2026-12-09/Brilliant-fish-and-dragon-dance-1SK5qP34Goo/p.html"
     },
     {
       "id": "n08",
       "date": "2026-12-09",
-      "src": "CGTN·Sports",
-      "title": "China drawn with Iran, Tajikistan, Malaysia at 2027 AFC U20 Asian Cup",
-      "link": "https://news.cgtn.com/news/2026-12-09/China-drawn-with-Iran-Tajikistan-Malaysia-at-2027-AFC-U20-Asian-Cup-1SJao4n2pgs/p.html"
+      "src": "CGTN·Travel",
+      "title": "Morning Flavors: Exploring Hefei's Bustling Siwan Market",
+      "link": "https://news.cgtn.com/news/2026-12-09/Morning-Flavors-Exploring-Hefei-s-Bustling-Siwan-Market-1SK2XSngJYk/p.html"
     },
     {
       "id": "n09",
       "date": "2026-12-07",
-      "src": "CGTN·Culture",
-      "title": "Blue carpet, global voices: Hainan film festival opens",
-      "link": "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html"
+      "src": "CGTN·Sports",
+      "title": "CMG, IOC sign new cooperation agreement for 2028 Olympics",
+      "link": "https://news.cgtn.com/news/2026-12-07/CMG-IOC-sign-new-cooperation-agreement-for-2028-Olympics-1SGleidjrAA/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-12-06",
-      "src": "CGTN·Travel",
-      "title": "A millennia-long legacy: Bronze inscriptions and modern craftsmanship",
-      "link": "https://news.cgtn.com/news/2026-12-06/This-is-Baoji-Where-ancient-history-meets-modern-vitality-1SEOhQ5ZNXa/p.html"
+      "date": "2026-12-07",
+      "src": "CGTN·Business",
+      "title": "Xi chairs symposium to solicit advice on economic work",
+      "link": "https://news.cgtn.com/news/2026-12-07/Xi-chairs-symposium-to-solicit-advice-on-economic-work-1SGcdtD4exq/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-12-04",
-      "src": "CGTN·Business",
-      "title": "Energy expert: China helps ease pressure on global oil prices",
-      "link": "https://news.cgtn.com/news/2026-12-04/Energy-expert-China-helps-ease-pressure-on-global-oil-prices-1SBns6m3CM0/p.html"
+      "date": "2026-12-06",
+      "src": "CGTN·Culture",
+      "title": "'It is great to be home': American pickleball players return to China",
+      "link": "https://news.cgtn.com/news/2026-12-06/-It-is-great-to-be-home-American-pickleball-players-return-to-China-1SCS4D4aKis/p.html"
     },
     {
       "id": "n12",
       "date": "2026-12-02",
       "src": "CGTN·Culture",
-      "title": "Around the Chinese table",
-      "link": "https://news.cgtn.com/news/2026-12-02/Around-the-Chinese-table-1Sy1HJ5RumI/p.html"
+      "title": "Song Sao fish soup: A taste of 800 years of history",
+      "link": "https://news.cgtn.com/news/2026-12-02/Song-Sao-fish-soup-A-taste-of-800-years-of-history-1SxMdFHAhyg/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-17",
+      "date": "2026-11-12",
       "src": "CGTN·Travel",
-      "title": "Ambassador Xie Feng urges stronger ties at US-China Hong Kong Forum",
-      "link": "https://newsus.cgtn.com/news/2026-11-17/Ambassador-Xie-Feng-urges-stronger-ties-at-US-China-Hong-Kong-Forum-1S8qQUbHVw4/p.html"
+      "title": "Why This American Engineer Never Left Shenzhen",
+      "link": "https://news.cgtn.com/news/2026-11-12/Why-This-American-Engineer-Never-Left-Shenzhen-1S0wDT2Gm9a/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-15",
+      "date": "2026-11-06",
       "src": "CGTN·Sports",
-      "title": "Ning, Lian strike gold for China at Speed Skating World Cup in Beijing",
-      "link": "https://news.cgtn.com/news/2026-11-15/Ning-Lian-strike-gold-for-China-at-Speed-Skating-World-Cup-in-Beijing-1S5kuLkz7Ta/p.html"
+      "title": "Cristiano Ronaldo says adeus to football",
+      "link": "https://newsus.cgtn.com/news/2026-11-06/Cristiano-Ronaldo-says-adeus-to-football-1RPO2vwld4s/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-23",
+      "date": "2026-10-18",
       "src": "CGTN·Sports",
-      "title": "China retain men's team crown at table tennis Asian Championships",
-      "link": "https://news.cgtn.com/news/2026-10-23/China-retain-men-s-team-crown-at-table-tennis-Asian-Championships--1RtdlbtQcy4/p.html"
+      "title": "Zverev, Medvedev ousted with Spanish duo to clash for Shanghai title",
+      "link": "https://news.cgtn.com/news/2026-10-18/Zverev-Medvedev-ousted-with-Spanish-duo-to-clash-for-Shanghai-title-1RkV2SW3mpi/p.html"
     }
   ],
   "readings": [
