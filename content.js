@@ -5,108 +5,108 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-11",
-      "src": "CGTN·Culture",
-      "title": "Qinghai-Hainan film ties: New cross-regional model at HIIFF",
-      "link": "https://news.cgtn.com/news/2026-12-11/Qinghai-Hainan-film-ties-New-cross-regional-model-at-HIIFF-1SMZgjPg9xe/p.html"
+      "date": "2026-12-13",
+      "src": "CGTN·China",
+      "title": "Creative team reflects on “Mount Everest: Beyond the Clouds”",
+      "link": "https://newsus.cgtn.com/news/2026-12-13/Creative-team-reflects-on-Mount-Everest-Beyond-the-Clouds--1SPjxL5LJEA/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "src": "CGTN·Business",
-      "title": "Coffee is the G20's test case",
-      "link": "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html"
+      "title": "How new quality productive forces are transforming China's economy",
+      "link": "https://news.cgtn.com/news/2026-12-12/How-new-quality-productive-forces-are-transforming-China-s-economy-1SOCmKOD79e/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "src": "CGTN·Business",
-      "title": "UCLG: Local issues can also find mention at big summits",
-      "link": "https://news.cgtn.com/news/2026-12-11/UCLG-Local-issues-can-also-find-mention-at-big-summits-1SN44iuWUOQ/p.html"
+      "title": "Quick charge, long chain: What G20 energy cooperation really means",
+      "link": "https://news.cgtn.com/news/2026-12-12/Quick-charge-long-chain-What-G20-energy-cooperation-really-means-1SODC78sJY4/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "src": "CGTN·China",
-      "title": "China congratulates Israel on formation of new government",
-      "link": "https://news.cgtn.com/news/2026-12-11/China-congratulates-Israel-on-formation-of-new-government-1SMS5ZHWDok/p.html"
+      "title": "Winter spectacle: A snowy wonderland above the clouds",
+      "link": "https://news.cgtn.com/news/2026-12-12/Winter-spectacle-A-snowy-wonderland-above-the-clouds-1SOcbFFu0w0/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "src": "CGTN·China",
-      "title": "Chinese premier chairs State Council executive meeting",
-      "link": "https://news.cgtn.com/news/2026-12-11/Chinese-premier-chairs-State-Council-executive-meeting-1SNcADcbHoY/p.html"
+      "title": "TURNING COMMITMENTS INTO ACTION",
+      "link": "https://news.cgtn.com/news/2026-12-12/TURNING-COMMITMENTS-INTO-ACTION--1SOfRqEvHva/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-11",
-      "src": "CGTN·China",
-      "title": "China's AI blackboard bridges digital divide",
-      "link": "https://news.cgtn.com/news/2026-12-11/China-s-AI-blackboard-bridges-digital-divide-1SLAtclRO3m/p.html"
+      "date": "2026-12-10",
+      "src": "CGTN·Culture",
+      "title": "A journey of mutual discovery",
+      "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "src": "CGTN·Travel",
-      "title": "Brilliant fish and dragon dance",
-      "link": "https://news.cgtn.com/news/2026-12-09/Brilliant-fish-and-dragon-dance-1SK5qP34Goo/p.html"
+      "title": "New research sheds light on a Sanxingdui ritual scene",
+      "link": "https://news.cgtn.com/news/2026-12-10/New-research-sheds-light-on-a-Sanxingdui-ritual-scene-1SKX2VkYW0o/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-12-09",
-      "src": "CGTN·Travel",
-      "title": "Morning Flavors: Exploring Hefei's Bustling Siwan Market",
-      "link": "https://news.cgtn.com/news/2026-12-09/Morning-Flavors-Exploring-Hefei-s-Bustling-Siwan-Market-1SK2XSngJYk/p.html"
+      "date": "2026-12-06",
+      "src": "CGTN·Culture",
+      "title": "Maritime Silk Road cultural exchange event held in Guangdong",
+      "link": "https://news.cgtn.com/news/2026-12-06/Maritime-Silk-Road-cultural-exchange-event-held-in-Guangdong-1SEGbTqHbvG/p.html"
     },
     {
       "id": "n09",
-      "date": "2026-12-07",
+      "date": "2026-12-05",
       "src": "CGTN·Sports",
-      "title": "CMG, IOC sign new cooperation agreement for 2028 Olympics",
-      "link": "https://news.cgtn.com/news/2026-12-07/CMG-IOC-sign-new-cooperation-agreement-for-2028-Olympics-1SGleidjrAA/p.html"
+      "title": "China clinch Yongchuan title with dominant win over Malawi",
+      "link": "https://news.cgtn.com/news/2026-12-05/China-clinch-Yongchuan-title-with-dominant-win-over-Malawi-1SCyiAR0shy/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-12-07",
-      "src": "CGTN·Business",
-      "title": "Xi chairs symposium to solicit advice on economic work",
-      "link": "https://news.cgtn.com/news/2026-12-07/Xi-chairs-symposium-to-solicit-advice-on-economic-work-1SGcdtD4exq/p.html"
+      "date": "2026-12-05",
+      "src": "CGTN·Culture",
+      "title": "Discover the rituals behind Chinese food in ancient times",
+      "link": "https://news.cgtn.com/news/2026-12-05/Discover-the-rituals-behind-Chinese-food-in-ancient-times-1SCAlVqwPio/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-12-06",
-      "src": "CGTN·Culture",
-      "title": "'It is great to be home': American pickleball players return to China",
-      "link": "https://news.cgtn.com/news/2026-12-06/-It-is-great-to-be-home-American-pickleball-players-return-to-China-1SCS4D4aKis/p.html"
+      "date": "2026-12-04",
+      "src": "CGTN·Business",
+      "title": "Cameroon's economy projected to grow by 3.6% in 2027",
+      "link": "https://newsaf.cgtn.com/news/2026-12-04/Cameroon-s-economy-projected-to-grow-by-3-6-in-2027-1SBh3U6Wego/p.html"
     },
     {
       "id": "n12",
       "date": "2026-12-02",
-      "src": "CGTN·Culture",
-      "title": "Song Sao fish soup: A taste of 800 years of history",
-      "link": "https://news.cgtn.com/news/2026-12-02/Song-Sao-fish-soup-A-taste-of-800-years-of-history-1SxMdFHAhyg/p.html"
+      "src": "CGTN·Travel",
+      "title": "Waking Up with Hefei: Inside Sifang Morning Market",
+      "link": "https://news.cgtn.com/news/2026-12-02/Waking-Up-with-Hefei-Inside-Sifang-Morning-Market-1SvgXCEy81O/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-12",
+      "date": "2026-12-02",
       "src": "CGTN·Travel",
-      "title": "Why This American Engineer Never Left Shenzhen",
-      "link": "https://news.cgtn.com/news/2026-11-12/Why-This-American-Engineer-Never-Left-Shenzhen-1S0wDT2Gm9a/p.html"
+      "title": "Arxan's Unfrozen River: Dry-suit floating amid winter snow and rime",
+      "link": "https://news.cgtn.com/news/2026-12-02/Arxan-s-Unfrozen-River-Dry-suit-floating-amid-winter-snow-and-rime-1SxRazCTyhi/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-06",
+      "date": "2026-11-09",
       "src": "CGTN·Sports",
-      "title": "Cristiano Ronaldo says adeus to football",
-      "link": "https://newsus.cgtn.com/news/2026-11-06/Cristiano-Ronaldo-says-adeus-to-football-1RPO2vwld4s/p.html"
+      "title": "Chasing limits at 4,600m: The race across Siguniang Mountain",
+      "link": "https://news.cgtn.com/news/2026-11-09/Chasing-limits-at-4-600m-The-race-across-Siguniang-Mountain-1RUlOhMTlAc/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-18",
+      "date": "2026-10-31",
       "src": "CGTN·Sports",
-      "title": "Zverev, Medvedev ousted with Spanish duo to clash for Shanghai title",
-      "link": "https://news.cgtn.com/news/2026-10-18/Zverev-Medvedev-ousted-with-Spanish-duo-to-clash-for-Shanghai-title-1RkV2SW3mpi/p.html"
+      "title": "Kane's Ballon d'Or: Goals, glory, or the story?",
+      "link": "https://news.cgtn.com/news/2026-10-31/Kane-s-Ballon-d-Or-Goals-glory-or-the-story--1RGpORdjj1u/p.html"
     }
   ],
   "readings": [
