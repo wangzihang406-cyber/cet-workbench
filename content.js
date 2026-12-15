@@ -1,49 +1,49 @@
 // 四六级备考工作台 · 每日内容包
 // news 由每日自动化真实抓取 CGTN RSS（多个频道，链接已逐条验证 200）；readings/listenings/dialogues 为 AI 原创改写（四六级难度）
 window.CET_CONTENT = {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "src": "CGTN·Business",
-      "title": "As some build walls, China’s 25 WTO years back its open trade pledge",
-      "link": "https://news.cgtn.com/news/2026-12-11/As-some-build-walls-China-s-25-WTO-years-back-its-open-trade-pledge-1SMMhLuFS0M/p.html"
+      "title": "Panda your way through Chengdu!",
+      "link": "https://news.cgtn.com/news/2026-12-14/Panda-your-way-through-Chengdu--1SRIwuXKSVq/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-11",
-      "src": "CGTN·Business",
-      "title": "Graphics: Key shifts at the 2026 Central Economic Work Conference",
-      "link": "https://news.cgtn.com/news/2026-12-11/Graphics-Key-shifts-at-the-2026-Central-Economic-Work-Conference-1SN73l94ebe/p.html"
+      "date": "2026-12-14",
+      "src": "CGTN·China",
+      "title": "China sends 31st group of low-orbit internet satellites into space",
+      "link": "https://news.cgtn.com/news/2026-12-14/China-sends-31st-group-of-low-orbit-internet-satellites-into-space-1SS0AMhdFwQ/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-11",
+      "date": "2026-12-13",
       "src": "CGTN·China",
-      "title": "China expands AI agenda to jobs, industry and security",
-      "link": "https://news.cgtn.com/news/2026-12-11/China-expands-AI-agenda-to-jobs-industry-and-security-1SNjdEY0aCA/p.html"
+      "title": "Meet the designer behind China’s Spider-Man poster",
+      "link": "https://newsus.cgtn.com/news/2026-12-13/Meet-the-designer-behind-China-s-Spider-Man-poster-1SPssuGJ17i/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-11",
+      "date": "2026-12-13",
       "src": "CGTN·China",
-      "title": "Chinese premier chairs State Council executive meeting",
-      "link": "https://news.cgtn.com/news/2026-12-11/Chinese-premier-chairs-State-Council-executive-meeting-1SNcADcbHoY/p.html"
+      "title": "Creative team reflects on “Mount Everest: Beyond the Clouds”",
+      "link": "https://newsus.cgtn.com/news/2026-12-13/Creative-team-reflects-on-Mount-Everest-Beyond-the-Clouds--1SPjxL5LJEA/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-11",
-      "src": "CGTN·China",
-      "title": "Defenders of a historical verdict",
-      "link": "https://news.cgtn.com/news/2026-12-11/Defenders-of-a-historical-verdict--1SMOORl3ESQ/p.html"
+      "date": "2026-12-12",
+      "src": "CGTN·Business",
+      "title": "China urges US automakers to safeguard stable global supply chains",
+      "link": "https://news.cgtn.com/news/2026-12-12/China-urges-US-automakers-to-safeguard-stable-global-supply-chains-1SOSjwakecw/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "src": "CGTN·Culture",
-      "title": "A journey of mutual discovery",
-      "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
+      "title": "Qingdao and Miami: A sister-city connection",
+      "link": "https://news.cgtn.com/news/2026-12-11/Qingdao-and-Miami-A-sister-city-connection-1SMU9fHkx9u/p.html"
     },
     {
       "id": "n07",
@@ -54,31 +54,31 @@ window.CET_CONTENT = {
     },
     {
       "id": "n08",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "src": "CGTN·Business",
-      "title": "Xi chairs CPC leadership meeting on 2027 economic work, Party conduct",
-      "link": "https://news.cgtn.com/news/2026-12-07/Xi-chairs-CPC-leadership-meeting-on-2027-economic-work-Party-conduct-1SG9tvvxTUc/p.html"
+      "title": "Indonesia's Whoosh high-speed rail tops 18m passenger trips in 3 years",
+      "link": "https://news.cgtn.com/news/2026-12-08/Indonesia-s-Whoosh-high-speed-rail-tops-18m-passenger-trips-in-3-years-1SHBsPLviYo/p.html"
     },
     {
       "id": "n09",
-      "date": "2026-12-06",
+      "date": "2026-12-05",
       "src": "CGTN·Culture",
-      "title": "Maritime Silk Road cultural exchange event held in Guangdong",
-      "link": "https://news.cgtn.com/news/2026-12-06/Maritime-Silk-Road-cultural-exchange-event-held-in-Guangdong-1SEGbTqHbvG/p.html"
+      "title": "The Queen's Sword: A 3,000-year-old vision of home, state and peace",
+      "link": "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-A-3-000-year-old-vision-of-home-state-and-peace-1SCXHJcSI3C/p.html"
     },
     {
       "id": "n10",
       "date": "2026-12-05",
-      "src": "CGTN·Sports",
-      "title": "China clinch Yongchuan title with dominant win over Malawi",
-      "link": "https://news.cgtn.com/news/2026-12-05/China-clinch-Yongchuan-title-with-dominant-win-over-Malawi-1SCyiAR0shy/p.html"
+      "src": "CGTN·Culture",
+      "title": "The Queen’s Sword: No world beyond our own",
+      "link": "https://news.cgtn.com/news/2026-12-05/The-Queen-s-Sword-No-world-beyond-our-own-1SCWVdAleMM/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-12-05",
-      "src": "CGTN·Culture",
-      "title": "Discover the rituals behind Chinese food in ancient times",
-      "link": "https://news.cgtn.com/news/2026-12-05/Discover-the-rituals-behind-Chinese-food-in-ancient-times-1SCAlVqwPio/p.html"
+      "date": "2026-12-04",
+      "src": "CGTN·Sports",
+      "title": "One skip at a time: South African 'rope runner' takes on Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-04/One-skip-at-a-time-South-African-rope-runner-takes-on-Shanghai-1SzElZ48qC4/p.html"
     },
     {
       "id": "n12",
@@ -96,17 +96,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n14",
-      "date": "2026-11-09",
+      "date": "2026-10-30",
       "src": "CGTN·Sports",
-      "title": "Chasing limits at 4,600m: The race across Siguniang Mountain",
-      "link": "https://news.cgtn.com/news/2026-11-09/Chasing-limits-at-4-600m-The-race-across-Siguniang-Mountain-1RUlOhMTlAc/p.html"
+      "title": "Xi's special envoy to attend 4th Youth Olympic Games opening",
+      "link": "https://news.cgtn.com/news/2026-10-30/Xi-s-special-envoy-to-attend-4th-Youth-Olympic-Games-opening-1RFelwev0sg/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-31",
+      "date": "2026-10-29",
       "src": "CGTN·Sports",
-      "title": "Kane's Ballon d'Or: Goals, glory, or the story?",
-      "link": "https://news.cgtn.com/news/2026-10-31/Kane-s-Ballon-d-Or-Goals-glory-or-the-story--1RGpORdjj1u/p.html"
+      "title": "WTT Champions Montpellier: Wang edges Goda, Zhou stages comeback",
+      "link": "https://news.cgtn.com/news/2026-10-29/WTT-Champions-Montpellier-Wang-edges-Goda-Zhou-stages-comeback-1RDbvmRe8Lu/p.html"
     }
   ],
   "readings": [
