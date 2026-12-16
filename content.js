@@ -5,108 +5,108 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "src": "CGTN·Business",
-      "title": "Panda your way through Chengdu!",
-      "link": "https://news.cgtn.com/news/2026-12-14/Panda-your-way-through-Chengdu--1SRIwuXKSVq/p.html"
+      "title": "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade",
+      "link": "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "src": "CGTN·China",
-      "title": "China sends 31st group of low-orbit internet satellites into space",
-      "link": "https://news.cgtn.com/news/2026-12-14/China-sends-31st-group-of-low-orbit-internet-satellites-into-space-1SS0AMhdFwQ/p.html"
+      "title": "How can the G20 boost global economic growth through cooperation?",
+      "link": "https://news.cgtn.com/news/2026-12-15/How-can-the-G20-boost-global-economic-growth-through-cooperation--1STCitMuaVq/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "src": "CGTN·China",
-      "title": "Meet the designer behind China’s Spider-Man poster",
-      "link": "https://newsus.cgtn.com/news/2026-12-13/Meet-the-designer-behind-China-s-Spider-Man-poster-1SPssuGJ17i/p.html"
+      "title": "How a Pakistani astronaut became part of the Shenzhou-24 crew",
+      "link": "https://news.cgtn.com/news/2026-12-15/How-a-Pakistani-astronaut-became-part-of-the-Shenzhou-24-crew-1SRvG4IddOo/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "src": "CGTN·China",
-      "title": "Creative team reflects on “Mount Everest: Beyond the Clouds”",
-      "link": "https://newsus.cgtn.com/news/2026-12-13/Creative-team-reflects-on-Mount-Everest-Beyond-the-Clouds--1SPjxL5LJEA/p.html"
+      "title": "Xi urges China-UK cooperation in finance, biomedicine, new energy, AI",
+      "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-meets-British-PM-Burnham-in-Miami-1SSQqpXb4Pu/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-12",
+      "date": "2026-12-11",
       "src": "CGTN·Business",
-      "title": "China urges US automakers to safeguard stable global supply chains",
-      "link": "https://news.cgtn.com/news/2026-12-12/China-urges-US-automakers-to-safeguard-stable-global-supply-chains-1SOSjwakecw/p.html"
+      "title": "What's next for China's economy in 2027?",
+      "link": "https://news.cgtn.com/news/2026-12-11/What-s-next-for-China-s-economy-in-2027--1SN79FGBwzK/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "src": "CGTN·Culture",
-      "title": "A journey of mutual discovery",
-      "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
+      "title": "One voice, two cultures",
+      "link": "https://news.cgtn.com/news/2026-12-09/One-voice-two-cultures-1SBP4Sos0rm/p.html"
     },
     {
       "id": "n07",
       "date": "2026-12-09",
-      "src": "CGTN·Travel",
-      "title": "Where’s Alex? Lost in a sea of cars",
-      "link": "https://news.cgtn.com/news/2026-12-09/Where-s-Alex-Lost-in-a-sea-of-cars-1SIgiXpeNB6/p.html"
+      "src": "CGTN·Business",
+      "title": "BizDataDive: Asian New Yorkers fuel city's economic engine",
+      "link": "https://news.cgtn.com/news/2026-12-09/BizDataDive-Asian-New-Yorkers-fuel-city-s-economic-engine-1SJOAMFWdxe/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-12-08",
-      "src": "CGTN·Business",
-      "title": "Indonesia's Whoosh high-speed rail tops 18m passenger trips in 3 years",
-      "link": "https://news.cgtn.com/news/2026-12-08/Indonesia-s-Whoosh-high-speed-rail-tops-18m-passenger-trips-in-3-years-1SHBsPLviYo/p.html"
-    },
-    {
-      "id": "n09",
       "date": "2026-12-07",
-      "src": "CGTN·Culture",
+      "src": "CGTN·Travel",
       "title": "Around the world in one afternoon: Beijing World Park",
       "link": "https://news.cgtn.com/news/2026-12-07/Around-the-world-in-one-afternoon-Beijing-World-Park-1SGcmGDKLu0/p.html"
     },
     {
-      "id": "n10",
+      "id": "n09",
       "date": "2026-12-06",
-      "src": "CGTN·Travel",
-      "title": "A millennia-long legacy: Bronze inscriptions and modern craftsmanship",
-      "link": "https://news.cgtn.com/news/2026-12-06/This-is-Baoji-Where-ancient-history-meets-modern-vitality-1SEOhQ5ZNXa/p.html"
+      "src": "CGTN·Culture",
+      "title": "Living cultural system behind Chinese food in ancient times",
+      "link": "https://news.cgtn.com/news/2026-12-06/Living-cultural-system-behind-Chinese-food-in-ancient-times-1SEcMkLUT72/p.html"
+    },
+    {
+      "id": "n10",
+      "date": "2026-12-05",
+      "src": "CGTN·Culture",
+      "title": "AI film gala set to open at Hainan film festival",
+      "link": "https://news.cgtn.com/news/2026-12-05/AI-film-gala-set-to-open-at-Hainan-film-festival-1SCVg18MH96/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-12-05",
-      "src": "CGTN·Culture",
-      "title": "A taste of Quanzhou's heritage",
-      "link": "https://news.cgtn.com/news/2026-12-05/A-taste-of-Quanzhou-s-heritage-1SCwXiXcA7K/p.html"
+      "date": "2026-11-25",
+      "src": "CGTN·Travel",
+      "title": "Floral headdress trend brings new life to historic fishing village",
+      "link": "https://news.cgtn.com/news/2026-11-25/Floral-headdress-trend-brings-new-life-to-historic-fishing-village-1SmncVzrhkI/p.html"
     },
     {
       "id": "n12",
-      "date": "2026-11-30",
-      "src": "CGTN·Travel",
-      "title": "Fujian Tulou: A tradition of communal living and harmony",
-      "link": "https://news.cgtn.com/news/2026-11-30/Fujian-Tulou-A-tradition-of-communal-living-and-harmony-1SuA6IqcxLq/p.html"
+      "date": "2026-11-23",
+      "src": "CGTN·Sports",
+      "title": "CAF backs Infantino for fourth term as FIFA Chief",
+      "link": "https://newsaf.cgtn.com/news/2026-11-23/CAF-backs-Infantino-for-fourth-term-as-FIFA-Chief--1SjlyMK7lLy/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-28",
-      "src": "CGTN·Sports",
-      "title": "Breakout or beginning? Zhao Songyuan and China's U17 World Cup story",
-      "link": "https://news.cgtn.com/news/2026-11-28/Breakout-or-beginning-Zhao-Songyuan-and-China-s-U17-World-Cup-story-1SqYFlIpAwo/p.html"
+      "date": "2026-11-23",
+      "src": "CGTN·Travel",
+      "title": "Golden Fields and Living Crafts - the Colors of Shannan",
+      "link": "https://news.cgtn.com/news/2026-11-23/Golden-Fields-and-Living-Crafts-the-Colors-of-Shannan-1SevhSlA9DW/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-09",
+      "date": "2026-11-01",
       "src": "CGTN·Sports",
-      "title": "Dalian Yingbo stages epic comeback to claim first-ever CSL title",
-      "link": "https://news.cgtn.com/news/2026-11-09/Dalian-Yingbo-stages-epic-comeback-to-claim-first-ever-CSL-title-1RVqAuU3M2s/p.html"
+      "title": "Dakar 2026 Youth Olympics opens in historic first for Africa",
+      "link": "https://news.cgtn.com/news/2026-11-01/Dakar-2026-Youth-Olympics-opens-in-historic-first-for-Africa-1RI7RVnWsDu/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-28",
+      "date": "2026-10-26",
       "src": "CGTN·Sports",
-      "title": "China says it takes note of Mbappe's apology over China remarks",
-      "link": "https://news.cgtn.com/news/2026-10-28/China-says-it-takes-note-of-Mbappe-s-apology-over-China-remarks-1RBUuLd1e9O/p.html"
+      "title": "Zou Jingyuan wins parallel bars gold as gymnastics worlds conclude",
+      "link": "https://news.cgtn.com/news/2026-10-26/Zou-Jingyuan-wins-parallel-bars-gold-as-gymnastics-worlds-conclude-1Ryd2B15SBG/p.html"
     }
   ],
   "readings": [
