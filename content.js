@@ -5,52 +5,52 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "CGTN·China",
-      "title": "Senior Chinese official attends Thai royal cremation ceremony",
-      "link": "https://news.cgtn.com/news/2026-12-17/Senior-Chinese-official-attends-Thai-royal-cremation-ceremony--1SWjuq2cF3y/p.html"
+      "title": "Preview: CGTN's The Next Big Deal in Yiwu",
+      "link": "https://news.cgtn.com/news/2026-12-18/Preview-CGTN-s-The-Next-Big-Deal-in-Yiwu-1SX8pEDLYl2/p.html"
     },
     {
       "id": "n02",
       "date": "2026-12-16",
       "src": "CGTN·China",
-      "title": "'Once Upon a Time in the Middle East' joins Oscar shortlist",
-      "link": "https://news.cgtn.com/news/2026-12-16/-Once-Upon-a-Time-in-the-Middle-East-joins-Oscar-shortlist-1SV7KFH2ZfG/p.html"
+      "title": "Chinese icebreakers unload supplies in Antarctica",
+      "link": "https://news.cgtn.com/news/2026-12-16/Chinese-icebreakers-unload-supplies-in-Antarctica-1SUSACI8BDW/p.html"
     },
     {
       "id": "n03",
       "date": "2026-12-15",
       "src": "CGTN·China",
-      "title": "Home runners sweep four Group 1 titles as Ka Ying Rising makes history",
-      "link": "https://news.cgtn.com/news/2026-12-15/Home-runners-sweep-four-Group-1-titles-as-Ka-Ying-Rising-makes-history-1STnFBlomxW/p.html"
+      "title": "Senior CPC official stresses advancing new-type political party system",
+      "link": "https://news.cgtn.com/news/2026-12-15/Senior-CPC-official-stresses-advancing-new-type-political-party-system-1STSWKRzU0E/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-14",
+      "date": "2026-12-13",
       "src": "CGTN·Business",
-      "title": "BizFocus Ep.147: Code and the kiln's glow",
-      "link": "https://news.cgtn.com/news/2026-12-14/BizFocus-Ep-147-Code-and-the-kiln-s-glow-1SMFXbT4JBC/p.html"
+      "title": "New tools for all trades: Inside China's new quality productive forces",
+      "link": "https://news.cgtn.com/news/2026-12-13/New-tools-for-all-trades-Inside-China-s-new-quality-productive-forces-1SQb4EymIqk/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-14",
-      "src": "CGTN·Business",
-      "title": "China to work with all countries for mutual success, shared prosperity",
-      "link": "https://news.cgtn.com/news/2026-12-14/China-to-work-with-all-countries-for-mutual-success-shared-prosperity-1SSizFwvWYE/p.html"
-    },
-    {
-      "id": "n06",
       "date": "2026-12-11",
       "src": "CGTN·Culture",
       "title": "A classic Kunqu reimagined for the modern stage",
       "link": "https://news.cgtn.com/news/2026-12-11/A-classic-Kunqu-reimagined-for-the-modern-stage-1SMEw2DzYly/p.html"
     },
     {
-      "id": "n07",
-      "date": "2026-12-10",
+      "id": "n06",
+      "date": "2026-12-11",
       "src": "CGTN·Business",
-      "title": "Graphics: China's trade surges 25 years after WTO entry",
-      "link": "https://news.cgtn.com/news/2026-12-10/Graphics-China-s-trade-surges-25-years-after-WTO-entry-1SLhl9GwG8E/p.html"
+      "title": "How China is shaping its next stage of development",
+      "link": "https://news.cgtn.com/news/2026-12-11/How-China-is-shaping-its-next-stage-of-development-1SMSUwEXepi/p.html"
+    },
+    {
+      "id": "n07",
+      "date": "2026-12-09",
+      "src": "CGTN·Business",
+      "title": "Secretary general of metropolis: Cities drive real change",
+      "link": "https://news.cgtn.com/news/2026-12-09/Secretary-general-of-metropolis-Cities-drive-real-change-1SJQgy0az9m/p.html"
     },
     {
       "id": "n08",
