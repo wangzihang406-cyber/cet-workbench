@@ -21,57 +21,57 @@ window.CET_CONTENT = {
       "id": "n03",
       "date": "2026-12-18",
       "src": "CGTN·China",
-      "title": "Preview: CGTN's The Next Big Deal in Yiwu",
-      "link": "https://news.cgtn.com/news/2026-12-18/Preview-CGTN-s-The-Next-Big-Deal-in-Yiwu-1SX8pEDLYl2/p.html"
+      "title": "Xi signs order to issue regulations on military healthcare",
+      "link": "https://news.cgtn.com/news/2026-12-18/Xi-signs-order-to-issue-regulations-on-military-healthcare-1SYQGgKBpqo/p.html"
     },
     {
       "id": "n04",
+      "date": "2026-12-18",
+      "src": "CGTN·China",
+      "title": "Chinese FM to attend WAICO council plenary session in Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-18/Chinese-FM-to-attend-WAICO-council-plenary-session-in-Shanghai-1SYtisF4WSk/p.html"
+    },
+    {
+      "id": "n05",
+      "date": "2026-12-18",
+      "src": "CGTN·China",
+      "title": "One year on, Hainan FTP sees fresh momentum from expanded opening up",
+      "link": "https://news.cgtn.com/news/2026-12-18/One-year-on-Hainan-FTP-sees-fresh-momentum-from-expanded-opening-up-1SY5D3GfD2w/p.html"
+    },
+    {
+      "id": "n06",
       "date": "2026-12-17",
       "src": "CGTN·Travel",
       "title": "How to spend 24 hours in Hainan",
       "link": "https://news.cgtn.com/news/2026-12-17/How-to-spend-24-hours-in-Hainan-1SWOZivxmQE/p.html"
     },
     {
-      "id": "n05",
-      "date": "2026-12-16",
-      "src": "CGTN·China",
-      "title": "Chinese icebreakers unload supplies in Antarctica",
-      "link": "https://news.cgtn.com/news/2026-12-16/Chinese-icebreakers-unload-supplies-in-Antarctica-1SUSACI8BDW/p.html"
-    },
-    {
-      "id": "n06",
-      "date": "2026-12-15",
-      "src": "CGTN·China",
-      "title": "Senior CPC official stresses advancing new-type political party system",
-      "link": "https://news.cgtn.com/news/2026-12-15/Senior-CPC-official-stresses-advancing-new-type-political-party-system-1STSWKRzU0E/p.html"
-    },
-    {
       "id": "n07",
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "src": "CGTN·Business",
-      "title": "New tools for all trades: Inside China's new quality productive forces",
-      "link": "https://news.cgtn.com/news/2026-12-13/New-tools-for-all-trades-Inside-China-s-new-quality-productive-forces-1SQb4EymIqk/p.html"
+      "title": "What Xi Jinping’s speech at G20 summit signals",
+      "link": "https://newsus.cgtn.com/news/2026-12-15/What-Xi-Jinping-s-speech-at-G20-summit-signals-1SSXeV3cju0/p.html"
     },
     {
       "id": "n08",
+      "date": "2026-12-15",
+      "src": "CGTN·Business",
+      "title": "China, UNCTAD release reports on G20 trade and investment policymaking",
+      "link": "https://news.cgtn.com/news/2026-12-15/China-UNCTAD-release-reports-on-G20-trade-and-investment-policymaking-1SSXSMo4HoA/p.html"
+    },
+    {
+      "id": "n09",
+      "date": "2026-12-14",
+      "src": "CGTN·Business",
+      "title": "Panda your way through Chengdu!",
+      "link": "https://news.cgtn.com/news/2026-12-14/Panda-your-way-through-Chengdu--1SRIwuXKSVq/p.html"
+    },
+    {
+      "id": "n10",
       "date": "2026-12-11",
       "src": "CGTN·Culture",
       "title": "Which films topped critics'shared lists of 2026?",
       "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html"
-    },
-    {
-      "id": "n09",
-      "date": "2026-12-11",
-      "src": "CGTN·Business",
-      "title": "How China is shaping its next stage of development",
-      "link": "https://news.cgtn.com/news/2026-12-11/How-China-is-shaping-its-next-stage-of-development-1SMSUwEXepi/p.html"
-    },
-    {
-      "id": "n10",
-      "date": "2026-12-09",
-      "src": "CGTN·Business",
-      "title": "Secretary general of metropolis: Cities drive real change",
-      "link": "https://news.cgtn.com/news/2026-12-09/Secretary-general-of-metropolis-Cities-drive-real-change-1SJQgy0az9m/p.html"
     },
     {
       "id": "n11",
