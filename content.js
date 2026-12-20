@@ -5,108 +5,108 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "src": "CGTN·China",
-      "title": "Xi signs order to issue regulations on military healthcare",
-      "link": "https://news.cgtn.com/news/2026-12-18/Xi-signs-order-to-issue-regulations-on-military-healthcare-1SYQGgKBpqo/p.html"
+      "title": "China releases probe results on luxury MPV brake pedal fractures",
+      "link": "https://news.cgtn.com/news/2026-12-19/China-releases-probe-results-on-luxury-MPV-brake-pedal-fractures-1T0bwnn7dSw/p.html"
     },
     {
       "id": "n02",
       "date": "2026-12-18",
       "src": "CGTN·China",
-      "title": "Chinese FM to attend WAICO council plenary session in Shanghai",
-      "link": "https://news.cgtn.com/news/2026-12-18/Chinese-FM-to-attend-WAICO-council-plenary-session-in-Shanghai-1SYtisF4WSk/p.html"
+      "title": "CGTN's Within the Turning Tide: The Next Big Deal in Yiwu",
+      "link": "https://news.cgtn.com/news/2026-12-18/CGTN-s-Within-the-Turning-Tide-The-Next-Big-Deal-in-Yiwu-1SWwsKpTbfq/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-18",
-      "src": "CGTN·China",
-      "title": "One year on, Hainan FTP sees fresh momentum from expanded opening up",
-      "link": "https://news.cgtn.com/news/2026-12-18/One-year-on-Hainan-FTP-sees-fresh-momentum-from-expanded-opening-up-1SY5D3GfD2w/p.html"
-    },
-    {
-      "id": "n04",
       "date": "2026-12-17",
       "src": "CGTN·Culture",
       "title": "CMG unveils theme, logo and mascots for 2027 Spring Festival Gala",
       "link": "https://news.cgtn.com/news/2026-12-17/CMG-unveils-theme-and-logo-for-2027-Spring-Festival-Gala-1SWAgBaksPm/p.html"
     },
     {
+      "id": "n04",
+      "date": "2026-12-17",
+      "src": "CGTN·China",
+      "title": "China adds 20 countries to Hainan visa-free list in six new measures",
+      "link": "https://news.cgtn.com/news/2026-12-17/China-adds-20-countries-to-Hainan-visa-free-list-in-six-new-measures-1SX6Gz4PekE/p.html"
+    },
+    {
       "id": "n05",
       "date": "2026-12-15",
-      "src": "CGTN·Business",
-      "title": "What Xi Jinping’s speech at G20 summit signals",
-      "link": "https://newsus.cgtn.com/news/2026-12-15/What-Xi-Jinping-s-speech-at-G20-summit-signals-1SSXeV3cju0/p.html"
+      "src": "CGTN·Travel",
+      "title": "Above the clouds: Mornings on Jingmai Mountain",
+      "link": "https://news.cgtn.com/news/2026-12-15/Above-the-clouds-Mornings-on-Jingmai-Mountain-1STq2j4OqEo/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-15",
+      "date": "2026-12-11",
       "src": "CGTN·Business",
-      "title": "China, UNCTAD release reports on G20 trade and investment policymaking",
-      "link": "https://news.cgtn.com/news/2026-12-15/China-UNCTAD-release-reports-on-G20-trade-and-investment-policymaking-1SSXSMo4HoA/p.html"
+      "title": "What's next for China's economy in 2027?",
+      "link": "https://news.cgtn.com/news/2026-12-11/What-s-next-for-China-s-economy-in-2027--1SN79FGBwzK/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-14",
-      "src": "CGTN·Travel",
-      "title": "A Chinese Village in Miami? Yes, Really!",
-      "link": "https://news.cgtn.com/news/2026-12-14/A-Chinese-Village-in-Miami-Yes-Really--1SSgDOdufM4/p.html"
+      "date": "2026-12-11",
+      "src": "CGTN·Business",
+      "title": "How China is shaping its next stage of development",
+      "link": "https://news.cgtn.com/news/2026-12-11/How-China-is-shaping-its-next-stage-of-development-1SMSUwEXepi/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-12-14",
+      "date": "2026-12-11",
       "src": "CGTN·Business",
-      "title": "Panda your way through Chengdu!",
-      "link": "https://news.cgtn.com/news/2026-12-14/Panda-your-way-through-Chengdu--1SRIwuXKSVq/p.html"
+      "title": "China's economic priorities for 2027",
+      "link": "https://news.cgtn.com/news/2026-12-11/-China-s-economic-priorities-for-2027-1SMW1QhVn2w/p.html"
     },
     {
       "id": "n09",
-      "date": "2026-12-13",
-      "src": "CGTN·Sports",
-      "title": "China's Wang Chuqin, Sun Yingsha win mixed doubles title at WTT Finals",
-      "link": "https://news.cgtn.com/news/2026-12-13/China-s-Wang-Chuqin-Sun-Yingsha-win-mixed-doubles-title-at-WTT-Finals-1SPRDPVZVzq/p.html"
-    },
-    {
-      "id": "n10",
       "date": "2026-12-10",
       "src": "CGTN·Culture",
       "title": "A journey of mutual discovery",
       "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
     },
     {
-      "id": "n11",
-      "date": "2026-12-08",
-      "src": "CGTN·Travel",
-      "title": "Watching the fish lantern dance vs. actually trying it",
-      "link": "https://news.cgtn.com/news/2026-12-08/Watching-the-fish-lantern-dance-vs-actually-trying-it--1SI7uqnlzZC/p.html"
-    },
-    {
-      "id": "n12",
+      "id": "n10",
       "date": "2026-12-07",
       "src": "CGTN·Culture",
       "title": "Blue carpet, global voices: Hainan film festival opens",
       "link": "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html"
     },
     {
-      "id": "n13",
-      "date": "2026-11-26",
+      "id": "n11",
+      "date": "2026-12-07",
       "src": "CGTN·Travel",
-      "title": "Following the seasons: The wisdom of Xinjiang's Kazakh herders",
-      "link": "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html"
+      "title": "Around the world in one afternoon: Beijing World Park",
+      "link": "https://news.cgtn.com/news/2026-12-07/Around-the-world-in-one-afternoon-Beijing-World-Park-1SGcmGDKLu0/p.html"
+    },
+    {
+      "id": "n12",
+      "date": "2026-11-25",
+      "src": "CGTN·Travel",
+      "title": "How the Hani people shaped a living landscape through coexistence",
+      "link": "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html"
+    },
+    {
+      "id": "n13",
+      "date": "2026-11-22",
+      "src": "CGTN·Sports",
+      "title": "Hong Kong Bulls and Jiangxi Daqian pull off CBA Club Cup upsets",
+      "link": "https://news.cgtn.com/news/2026-11-22/Hong-Kong-Bulls-and-Jiangxi-Daqian-pull-off-CBA-Club-Cup-upsets-1SgZuoeY4da/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-17",
+      "date": "2026-11-14",
       "src": "CGTN·Sports",
-      "title": "Wirtz bags brace as Germany thrashes Netherlands 5-0 in Nations League",
-      "link": "https://news.cgtn.com/news/2026-11-17/Wirtz-bags-brace-as-Germany-thrashes-Netherlands-5-0-in-Nations-League-1S8PwntxC9i/p.html"
+      "title": "Dakar 2026 closes as Africa's historic first Olympic event ends",
+      "link": "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-26",
+      "date": "2026-10-29",
       "src": "CGTN·Sports",
-      "title": "Chen Yi crowned in women's singles at table tennis Asian Championships",
-      "link": "https://news.cgtn.com/news/2026-10-26/Chen-Yi-crowned-in-women-s-singles-at-table-tennis-Asian-Championships-1RydnRZWy7C/p.html"
+      "title": "Hong Kexin claims gold for China at World Wrestling Championships",
+      "link": "https://news.cgtn.com/news/2026-10-29/Hong-Kexin-claims-gold-for-China-at-World-Wrestling-Championships-1RDbGrrMclG/p.html"
     }
   ],
   "readings": [
