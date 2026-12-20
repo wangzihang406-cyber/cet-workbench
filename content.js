@@ -20,23 +20,23 @@ window.CET_CONTENT = {
     {
       "id": "n03",
       "date": "2026-12-17",
-      "src": "CGTN·Culture",
-      "title": "CMG unveils theme, logo and mascots for 2027 Spring Festival Gala",
-      "link": "https://news.cgtn.com/news/2026-12-17/CMG-unveils-theme-and-logo-for-2027-Spring-Festival-Gala-1SWAgBaksPm/p.html"
-    },
-    {
-      "id": "n04",
-      "date": "2026-12-17",
       "src": "CGTN·China",
       "title": "China adds 20 countries to Hainan visa-free list in six new measures",
       "link": "https://news.cgtn.com/news/2026-12-17/China-adds-20-countries-to-Hainan-visa-free-list-in-six-new-measures-1SX6Gz4PekE/p.html"
     },
     {
-      "id": "n05",
+      "id": "n04",
       "date": "2026-12-15",
       "src": "CGTN·Travel",
       "title": "Above the clouds: Mornings on Jingmai Mountain",
       "link": "https://news.cgtn.com/news/2026-12-15/Above-the-clouds-Mornings-on-Jingmai-Mountain-1STq2j4OqEo/p.html"
+    },
+    {
+      "id": "n05",
+      "date": "2026-12-11",
+      "src": "CGTN·Culture",
+      "title": "Which films topped critics'shared lists of 2026?",
+      "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html"
     },
     {
       "id": "n06",
@@ -61,17 +61,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n09",
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "src": "CGTN·Culture",
-      "title": "A journey of mutual discovery",
-      "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
+      "title": "Bold visions and Asian premieres showcase new possibilities at HIIFF",
+      "link": "https://news.cgtn.com/news/2026-12-09/Bold-visions-and-Asian-premieres-showcase-new-possibilities-at-HIIFF-1SJxveE5R5u/p.html"
     },
     {
       "id": "n10",
       "date": "2026-12-07",
       "src": "CGTN·Culture",
-      "title": "Blue carpet, global voices: Hainan film festival opens",
-      "link": "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html"
+      "title": "HIIFF 2026: Locarno artistic director sees vitality in Chinese cinema",
+      "link": "https://news.cgtn.com/news/2026-12-07/HIIFF-2026-Locarno-artistic-director-sees-vitality-in-Chinese-cinema-1SFVpydfUeA/p.html"
     },
     {
       "id": "n11",
