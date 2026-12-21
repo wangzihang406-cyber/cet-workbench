@@ -5,24 +5,24 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "src": "CGTN·China",
-      "title": "China releases probe results on luxury MPV brake pedal fractures",
-      "link": "https://news.cgtn.com/news/2026-12-19/China-releases-probe-results-on-luxury-MPV-brake-pedal-fractures-1T0bwnn7dSw/p.html"
+      "title": "China's Village Super League brings the world to Guizhou",
+      "link": "https://news.cgtn.com/news/2026-12-21/China-s-Village-Super-League-brings-the-world-to-Guizhou--1T2XV4rmrvi/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "src": "CGTN·China",
-      "title": "CGTN's Within the Turning Tide: The Next Big Deal in Yiwu",
-      "link": "https://news.cgtn.com/news/2026-12-18/CGTN-s-Within-the-Turning-Tide-The-Next-Big-Deal-in-Yiwu-1SWwsKpTbfq/p.html"
+      "title": "Macao marks 27th anniversary of its return to China",
+      "link": "https://news.cgtn.com/news/2026-12-20/Macao-marks-27th-anniversary-of-its-return-to-motherland-1T1uQE42hIA/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "CGTN·China",
-      "title": "China adds 20 countries to Hainan visa-free list in six new measures",
-      "link": "https://news.cgtn.com/news/2026-12-17/China-adds-20-countries-to-Hainan-visa-free-list-in-six-new-measures-1SX6Gz4PekE/p.html"
+      "title": "Report: China cuts mobile source air pollutions by 22% in five years",
+      "link": "https://news.cgtn.com/news/2026-12-18/Report-China-cuts-mobile-source-air-pollutions-by-22-in-five-years-1SYxGma1iN2/p.html"
     },
     {
       "id": "n04",
@@ -33,31 +33,31 @@ window.CET_CONTENT = {
     },
     {
       "id": "n05",
-      "date": "2026-12-11",
-      "src": "CGTN·Culture",
-      "title": "Which films topped critics'shared lists of 2026?",
-      "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html"
+      "date": "2026-12-15",
+      "src": "CGTN·Business",
+      "title": "China, UNCTAD release reports on G20 trade and investment policymaking",
+      "link": "https://news.cgtn.com/news/2026-12-15/China-UNCTAD-release-reports-on-G20-trade-and-investment-policymaking-1SSXSMo4HoA/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "src": "CGTN·Business",
-      "title": "What's next for China's economy in 2027?",
-      "link": "https://news.cgtn.com/news/2026-12-11/What-s-next-for-China-s-economy-in-2027--1SN79FGBwzK/p.html"
+      "title": "China's economy expected to grow around 4.6% in 2026: official",
+      "link": "https://news.cgtn.com/news/2026-12-14/China-s-economy-expected-to-grow-around-4-6-in-2026-official-1SSan9RPZwQ/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "src": "CGTN·Business",
-      "title": "How China is shaping its next stage of development",
-      "link": "https://news.cgtn.com/news/2026-12-11/How-China-is-shaping-its-next-stage-of-development-1SMSUwEXepi/p.html"
+      "title": "BizFocus Ep.147: Code and the kiln's glow",
+      "link": "https://news.cgtn.com/news/2026-12-14/BizFocus-Ep-147-Code-and-the-kiln-s-glow-1SMFXbT4JBC/p.html"
     },
     {
       "id": "n08",
       "date": "2026-12-11",
-      "src": "CGTN·Business",
-      "title": "China's economic priorities for 2027",
-      "link": "https://news.cgtn.com/news/2026-12-11/-China-s-economic-priorities-for-2027-1SMW1QhVn2w/p.html"
+      "src": "CGTN·Culture",
+      "title": "Which films topped critics'shared lists of 2026?",
+      "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html"
     },
     {
       "id": "n09",
