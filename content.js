@@ -26,10 +26,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n04",
-      "date": "2026-12-15",
-      "src": "CGTN·Travel",
-      "title": "Above the clouds: Mornings on Jingmai Mountain",
-      "link": "https://news.cgtn.com/news/2026-12-15/Above-the-clouds-Mornings-on-Jingmai-Mountain-1STq2j4OqEo/p.html"
+      "date": "2026-12-16",
+      "src": "CGTN·Culture",
+      "title": "Paperworld China offers a preview of 2027's stationery trends",
+      "link": "https://news.cgtn.com/news/2026-12-16/Paperworld-China-offers-a-preview-of-2027-s-stationery-trends-1SVeDPanYRO/p.html"
     },
     {
       "id": "n05",
@@ -41,72 +41,72 @@ window.CET_CONTENT = {
     {
       "id": "n06",
       "date": "2026-12-14",
+      "src": "CGTN·Travel",
+      "title": "Harbin's giant snowmen return for another winter",
+      "link": "https://news.cgtn.com/news/2026-12-14/Harbin-s-giant-snowmen-return-for-another-winter-1SRREzxk2CQ/p.html"
+    },
+    {
+      "id": "n07",
+      "date": "2026-12-14",
       "src": "CGTN·Business",
       "title": "China's economy expected to grow around 4.6% in 2026: official",
       "link": "https://news.cgtn.com/news/2026-12-14/China-s-economy-expected-to-grow-around-4-6-in-2026-official-1SSan9RPZwQ/p.html"
     },
     {
-      "id": "n07",
+      "id": "n08",
       "date": "2026-12-14",
       "src": "CGTN·Business",
       "title": "BizFocus Ep.147: Code and the kiln's glow",
       "link": "https://news.cgtn.com/news/2026-12-14/BizFocus-Ep-147-Code-and-the-kiln-s-glow-1SMFXbT4JBC/p.html"
     },
     {
-      "id": "n08",
-      "date": "2026-12-11",
-      "src": "CGTN·Culture",
-      "title": "Which films topped critics'shared lists of 2026?",
-      "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html"
-    },
-    {
       "id": "n09",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "src": "CGTN·Culture",
-      "title": "Bold visions and Asian premieres showcase new possibilities at HIIFF",
-      "link": "https://news.cgtn.com/news/2026-12-09/Bold-visions-and-Asian-premieres-showcase-new-possibilities-at-HIIFF-1SJxveE5R5u/p.html"
+      "title": "A journey of mutual discovery",
+      "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-12-07",
-      "src": "CGTN·Culture",
-      "title": "HIIFF 2026: Locarno artistic director sees vitality in Chinese cinema",
-      "link": "https://news.cgtn.com/news/2026-12-07/HIIFF-2026-Locarno-artistic-director-sees-vitality-in-Chinese-cinema-1SFVpydfUeA/p.html"
+      "date": "2026-12-08",
+      "src": "CGTN·Travel",
+      "title": "Forgetting the words while singing Huangmei Opera",
+      "link": "https://news.cgtn.com/news/2026-12-08/Forgetting-the-words-while-singing-Huangmei-Opera-1SI8CL6i772/p.html"
     },
     {
       "id": "n11",
       "date": "2026-12-07",
-      "src": "CGTN·Travel",
-      "title": "Around the world in one afternoon: Beijing World Park",
-      "link": "https://news.cgtn.com/news/2026-12-07/Around-the-world-in-one-afternoon-Beijing-World-Park-1SGcmGDKLu0/p.html"
+      "src": "CGTN·Sports",
+      "title": "China wins fourth straight ITTF Mixed Team World Cup",
+      "link": "https://news.cgtn.com/news/2026-12-07/China-wins-fourth-straight-ITTF-Mixed-Team-World-Cup-1SFVcBJxB7i/p.html"
     },
     {
       "id": "n12",
-      "date": "2026-11-25",
-      "src": "CGTN·Travel",
-      "title": "How the Hani people shaped a living landscape through coexistence",
-      "link": "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html"
+      "date": "2026-12-07",
+      "src": "CGTN·Culture",
+      "title": "Giona A. Nazzaro on the diversity of China's new filmmakers",
+      "link": "https://news.cgtn.com/news/2026-12-07/Giona-A-Nazzaro-on-the-diversity-of-China-s-new-filmmakers-1SGf3HwlQ88/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-22",
-      "src": "CGTN·Sports",
-      "title": "Hong Kong Bulls and Jiangxi Daqian pull off CBA Club Cup upsets",
-      "link": "https://news.cgtn.com/news/2026-11-22/Hong-Kong-Bulls-and-Jiangxi-Daqian-pull-off-CBA-Club-Cup-upsets-1SgZuoeY4da/p.html"
+      "date": "2026-12-03",
+      "src": "CGTN·Travel",
+      "title": "Anhui offers adrenaline one minute, soothing relaxation the next",
+      "link": "https://news.cgtn.com/news/2026-12-03/Anhui-offers-adrenaline-one-minute-soothing-relaxation-the-next-1Szt0lAomY0/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-14",
+      "date": "2026-11-17",
       "src": "CGTN·Sports",
-      "title": "Dakar 2026 closes as Africa's historic first Olympic event ends",
-      "link": "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html"
+      "title": "Wirtz bags brace as Germany thrashes Netherlands 5-0 in Nations League",
+      "link": "https://news.cgtn.com/news/2026-11-17/Wirtz-bags-brace-as-Germany-thrashes-Netherlands-5-0-in-Nations-League-1S8PwntxC9i/p.html"
     },
     {
       "id": "n15",
       "date": "2026-10-29",
       "src": "CGTN·Sports",
-      "title": "Hong Kexin claims gold for China at World Wrestling Championships",
-      "link": "https://news.cgtn.com/news/2026-10-29/Hong-Kexin-claims-gold-for-China-at-World-Wrestling-Championships-1RDbGrrMclG/p.html"
+      "title": "South Africa bids to make Durban host city for 2036 or 2040 Olympics",
+      "link": "https://newsaf.cgtn.com/news/2026-10-29/South-Africa-bids-to-make-Durban-host-city-for-2036-or-2040-Olympics-1RDSAFFeeQM/p.html"
     }
   ],
   "readings": [
