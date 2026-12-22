@@ -7,57 +7,57 @@ window.CET_CONTENT = {
       "id": "n01",
       "date": "2026-12-21",
       "src": "CGTN·China",
-      "title": "China's Village Super League brings the world to Guizhou",
-      "link": "https://news.cgtn.com/news/2026-12-21/China-s-Village-Super-League-brings-the-world-to-Guizhou--1T2XV4rmrvi/p.html"
+      "title": "China, Central Asian countries vow deeper cooperation at FMs' meeting",
+      "link": "https://news.cgtn.com/news/2026-12-21/China-Central-Asian-countries-vow-deeper-cooperation-at-FMs-meeting-1T3UrVtRYeA/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "src": "CGTN·China",
-      "title": "Macao marks 27th anniversary of its return to China",
-      "link": "https://news.cgtn.com/news/2026-12-20/Macao-marks-27th-anniversary-of-its-return-to-motherland-1T1uQE42hIA/p.html"
+      "title": "A promise to the people: How China evaluates governance performance",
+      "link": "https://news.cgtn.com/news/2026-12-21/A-promise-to-the-people-How-China-evaluates-governance-performance-1T3dcF1i24w/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-18",
-      "src": "CGTN·China",
-      "title": "Report: China cuts mobile source air pollutions by 22% in five years",
-      "link": "https://news.cgtn.com/news/2026-12-18/Report-China-cuts-mobile-source-air-pollutions-by-22-in-five-years-1SYxGma1iN2/p.html"
+      "date": "2026-12-20",
+      "src": "CGTN·Travel",
+      "title": "1st Wi-Fi equipped C919 arrives in Macao SAR",
+      "link": "https://news.cgtn.com/news/2026-12-20/1st-Wi-Fi-equipped-C919-arrives-in-Macao-SAR-1T0uvHrGJ3i/p.html"
     },
     {
       "id": "n04",
+      "date": "2026-12-19",
+      "src": "CGTN·China",
+      "title": "China renews anti-dumping duties on US, South Korea, EU rubber",
+      "link": "https://news.cgtn.com/news/2026-12-19/China-renews-anti-dumping-duties-on-US-South-Korea-EU-rubber-1T0i9V2ODoA/p.html"
+    },
+    {
+      "id": "n05",
+      "date": "2026-12-17",
+      "src": "CGTN·Business",
+      "title": "China's new energy products are powering the global energy transition",
+      "link": "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html"
+    },
+    {
+      "id": "n06",
       "date": "2026-12-16",
       "src": "CGTN·Culture",
       "title": "Paperworld China offers a preview of 2027's stationery trends",
       "link": "https://news.cgtn.com/news/2026-12-16/Paperworld-China-offers-a-preview-of-2027-s-stationery-trends-1SVeDPanYRO/p.html"
     },
     {
-      "id": "n05",
+      "id": "n07",
       "date": "2026-12-15",
       "src": "CGTN·Business",
-      "title": "China, UNCTAD release reports on G20 trade and investment policymaking",
-      "link": "https://news.cgtn.com/news/2026-12-15/China-UNCTAD-release-reports-on-G20-trade-and-investment-policymaking-1SSXSMo4HoA/p.html"
-    },
-    {
-      "id": "n06",
-      "date": "2026-12-14",
-      "src": "CGTN·Travel",
-      "title": "Harbin's giant snowmen return for another winter",
-      "link": "https://news.cgtn.com/news/2026-12-14/Harbin-s-giant-snowmen-return-for-another-winter-1SRREzxk2CQ/p.html"
-    },
-    {
-      "id": "n07",
-      "date": "2026-12-14",
-      "src": "CGTN·Business",
-      "title": "China's economy expected to grow around 4.6% in 2026: official",
-      "link": "https://news.cgtn.com/news/2026-12-14/China-s-economy-expected-to-grow-around-4-6-in-2026-official-1SSan9RPZwQ/p.html"
+      "title": "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade",
+      "link": "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-12-14",
+      "date": "2026-12-11",
       "src": "CGTN·Business",
-      "title": "BizFocus Ep.147: Code and the kiln's glow",
-      "link": "https://news.cgtn.com/news/2026-12-14/BizFocus-Ep-147-Code-and-the-kiln-s-glow-1SMFXbT4JBC/p.html"
+      "title": "Coffee is the G20's test case",
+      "link": "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html"
     },
     {
       "id": "n09",
@@ -68,10 +68,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "src": "CGTN·Travel",
-      "title": "Forgetting the words while singing Huangmei Opera",
-      "link": "https://news.cgtn.com/news/2026-12-08/Forgetting-the-words-while-singing-Huangmei-Opera-1SI8CL6i772/p.html"
+      "title": "Chengkan's poetic architecture",
+      "link": "https://news.cgtn.com/news/2026-12-09/Chengkan-s-poetic-architecture-1SK3PDw1CBq/p.html"
     },
     {
       "id": "n11",
@@ -89,10 +89,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n13",
-      "date": "2026-12-03",
+      "date": "2026-11-25",
       "src": "CGTN·Travel",
-      "title": "Anhui offers adrenaline one minute, soothing relaxation the next",
-      "link": "https://news.cgtn.com/news/2026-12-03/Anhui-offers-adrenaline-one-minute-soothing-relaxation-the-next-1Szt0lAomY0/p.html"
+      "title": "How the Hani people shaped a living landscape through coexistence",
+      "link": "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html"
     },
     {
       "id": "n14",
