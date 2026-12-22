@@ -5,108 +5,108 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
+      "date": "2026-12-22",
+      "src": "CGTN·Culture",
+      "title": "Global IPs meet local creativity in Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-22/Global-IPs-meet-local-creativity-in-Shanghai-1T52q4gQt8Y/p.html"
+    },
+    {
+      "id": "n02",
       "date": "2026-12-21",
       "src": "CGTN·China",
       "title": "China, Central Asian countries vow deeper cooperation at FMs' meeting",
       "link": "https://news.cgtn.com/news/2026-12-21/China-Central-Asian-countries-vow-deeper-cooperation-at-FMs-meeting-1T3UrVtRYeA/p.html"
     },
     {
-      "id": "n02",
+      "id": "n03",
       "date": "2026-12-21",
       "src": "CGTN·China",
       "title": "A promise to the people: How China evaluates governance performance",
       "link": "https://news.cgtn.com/news/2026-12-21/A-promise-to-the-people-How-China-evaluates-governance-performance-1T3dcF1i24w/p.html"
     },
     {
-      "id": "n03",
+      "id": "n04",
+      "date": "2026-12-20",
+      "src": "CGTN·Sports",
+      "title": "Southern Tigers snap Royal Fighters' five-game winning streak in CBA",
+      "link": "https://news.cgtn.com/news/2026-12-20/Southern-Tigers-snap-Royal-Fighters-five-game-winning-streak-in-CBA-1T1t1skhvr2/p.html"
+    },
+    {
+      "id": "n05",
       "date": "2026-12-20",
       "src": "CGTN·Travel",
       "title": "1st Wi-Fi equipped C919 arrives in Macao SAR",
       "link": "https://news.cgtn.com/news/2026-12-20/1st-Wi-Fi-equipped-C919-arrives-in-Macao-SAR-1T0uvHrGJ3i/p.html"
     },
     {
-      "id": "n04",
+      "id": "n06",
       "date": "2026-12-19",
       "src": "CGTN·China",
       "title": "China renews anti-dumping duties on US, South Korea, EU rubber",
       "link": "https://news.cgtn.com/news/2026-12-19/China-renews-anti-dumping-duties-on-US-South-Korea-EU-rubber-1T0i9V2ODoA/p.html"
     },
     {
-      "id": "n05",
+      "id": "n07",
       "date": "2026-12-17",
       "src": "CGTN·Business",
       "title": "China's new energy products are powering the global energy transition",
       "link": "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html"
     },
     {
-      "id": "n06",
+      "id": "n08",
       "date": "2026-12-16",
       "src": "CGTN·Culture",
-      "title": "Paperworld China offers a preview of 2027's stationery trends",
-      "link": "https://news.cgtn.com/news/2026-12-16/Paperworld-China-offers-a-preview-of-2027-s-stationery-trends-1SVeDPanYRO/p.html"
+      "title": "Trailer | The Other Side of the Mountain",
+      "link": "https://news.cgtn.com/news/2026-12-16/Trailer-The-Other-Side-of-the-Mountain-1SUG6UdUWmQ/p.html"
     },
     {
-      "id": "n07",
+      "id": "n09",
       "date": "2026-12-15",
       "src": "CGTN·Business",
       "title": "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade",
       "link": "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html"
     },
     {
-      "id": "n08",
+      "id": "n10",
       "date": "2026-12-11",
       "src": "CGTN·Business",
       "title": "Coffee is the G20's test case",
       "link": "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html"
     },
     {
-      "id": "n09",
-      "date": "2026-12-10",
-      "src": "CGTN·Culture",
-      "title": "A journey of mutual discovery",
-      "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
-    },
-    {
-      "id": "n10",
+      "id": "n11",
       "date": "2026-12-09",
       "src": "CGTN·Travel",
       "title": "Chengkan's poetic architecture",
       "link": "https://news.cgtn.com/news/2026-12-09/Chengkan-s-poetic-architecture-1SK3PDw1CBq/p.html"
     },
     {
-      "id": "n11",
-      "date": "2026-12-07",
-      "src": "CGTN·Sports",
-      "title": "China wins fourth straight ITTF Mixed Team World Cup",
-      "link": "https://news.cgtn.com/news/2026-12-07/China-wins-fourth-straight-ITTF-Mixed-Team-World-Cup-1SFVcBJxB7i/p.html"
-    },
-    {
       "id": "n12",
       "date": "2026-12-07",
-      "src": "CGTN·Culture",
-      "title": "Giona A. Nazzaro on the diversity of China's new filmmakers",
-      "link": "https://news.cgtn.com/news/2026-12-07/Giona-A-Nazzaro-on-the-diversity-of-China-s-new-filmmakers-1SGf3HwlQ88/p.html"
+      "src": "CGTN·Sports",
+      "title": "CMG, IOC sign new cooperation agreement for 2028 Olympics",
+      "link": "https://news.cgtn.com/news/2026-12-07/CMG-IOC-sign-new-cooperation-agreement-for-2028-Olympics-1SGleidjrAA/p.html"
     },
     {
       "id": "n13",
+      "date": "2026-12-07",
+      "src": "CGTN·Culture",
+      "title": "Artists, traditional arts masters honored for Asia-Pacific exchange",
+      "link": "https://news.cgtn.com/news/2026-12-07/Artists-traditional-arts-masters-honored-for-Asia-Pacific-exchange-1SGiAguR9EQ/p.html"
+    },
+    {
+      "id": "n14",
       "date": "2026-11-25",
       "src": "CGTN·Travel",
       "title": "How the Hani people shaped a living landscape through coexistence",
       "link": "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html"
     },
     {
-      "id": "n14",
-      "date": "2026-11-17",
-      "src": "CGTN·Sports",
-      "title": "Wirtz bags brace as Germany thrashes Netherlands 5-0 in Nations League",
-      "link": "https://news.cgtn.com/news/2026-11-17/Wirtz-bags-brace-as-Germany-thrashes-Netherlands-5-0-in-Nations-League-1S8PwntxC9i/p.html"
-    },
-    {
       "id": "n15",
-      "date": "2026-10-29",
+      "date": "2026-11-13",
       "src": "CGTN·Sports",
-      "title": "South Africa bids to make Durban host city for 2036 or 2040 Olympics",
-      "link": "https://newsaf.cgtn.com/news/2026-10-29/South-Africa-bids-to-make-Durban-host-city-for-2036-or-2040-Olympics-1RDSAFFeeQM/p.html"
+      "title": "China drawn alongside DPRK, ROK, Philippines in LA 2028 qualifying",
+      "link": "https://news.cgtn.com/news/2026-11-13/China-drawn-alongside-DPRK-ROK-Philippines-in-LA-2028-qualifying-1S20ZKCzZqU/p.html"
     }
   ],
   "readings": [
