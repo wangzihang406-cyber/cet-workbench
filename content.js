@@ -5,59 +5,59 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-22",
-      "src": "CGTN·Culture",
-      "title": "Global IPs meet local creativity in Shanghai",
-      "link": "https://news.cgtn.com/news/2026-12-22/Global-IPs-meet-local-creativity-in-Shanghai-1T52q4gQt8Y/p.html"
+      "date": "2026-12-23",
+      "src": "CGTN·China",
+      "title": "Why thousands of fans are going wild for China’s amateur football",
+      "link": "https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-21",
-      "src": "CGTN·China",
-      "title": "China, Central Asian countries vow deeper cooperation at FMs' meeting",
-      "link": "https://news.cgtn.com/news/2026-12-21/China-Central-Asian-countries-vow-deeper-cooperation-at-FMs-meeting-1T3UrVtRYeA/p.html"
+      "date": "2026-12-22",
+      "src": "CGTN·Sports",
+      "title": "Cyclists compete across China-Vietnam border",
+      "link": "https://news.cgtn.com/news/2026-12-22/Cyclists-compete-across-China-Vietnam-border-1T5lKrvSQlW/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "src": "CGTN·China",
-      "title": "A promise to the people: How China evaluates governance performance",
-      "link": "https://news.cgtn.com/news/2026-12-21/A-promise-to-the-people-How-China-evaluates-governance-performance-1T3dcF1i24w/p.html"
+      "title": "Chinese FM calls on EU to view China objectively, rationally",
+      "link": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html"
     },
     {
       "id": "n04",
-      "date": "2026-12-20",
-      "src": "CGTN·Sports",
-      "title": "Southern Tigers snap Royal Fighters' five-game winning streak in CBA",
-      "link": "https://news.cgtn.com/news/2026-12-20/Southern-Tigers-snap-Royal-Fighters-five-game-winning-streak-in-CBA-1T1t1skhvr2/p.html"
+      "date": "2026-12-19",
+      "src": "CGTN·Culture",
+      "title": "Harbin Ice-Snow World brings 'Frozen' to life",
+      "link": "https://news.cgtn.com/news/2026-12-19/Harbin-Ice-Snow-World-brings-Frozen-to-life-1T07MkB10vS/p.html"
     },
     {
       "id": "n05",
-      "date": "2026-12-20",
-      "src": "CGTN·Travel",
-      "title": "1st Wi-Fi equipped C919 arrives in Macao SAR",
-      "link": "https://news.cgtn.com/news/2026-12-20/1st-Wi-Fi-equipped-C919-arrives-in-Macao-SAR-1T0uvHrGJ3i/p.html"
+      "date": "2026-12-19",
+      "src": "CGTN·China",
+      "title": "China's top legislator pays official goodwill visit to Indonesia",
+      "link": "https://news.cgtn.com/news/2026-12-19/China-s-top-legislator-pays-official-goodwill-visit-to-Indonesia-1SZCsuPhCLu/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-19",
-      "src": "CGTN·China",
-      "title": "China renews anti-dumping duties on US, South Korea, EU rubber",
-      "link": "https://news.cgtn.com/news/2026-12-19/China-renews-anti-dumping-duties-on-US-South-Korea-EU-rubber-1T0i9V2ODoA/p.html"
+      "date": "2026-12-18",
+      "src": "CGTN·Travel",
+      "title": "Hainan eases entry for international tourists",
+      "link": "https://news.cgtn.com/news/2026-12-18/Hainan-eases-entry-for-international-tourists-1SYz75y22as/p.html"
     },
     {
       "id": "n07",
       "date": "2026-12-17",
-      "src": "CGTN·Business",
-      "title": "China's new energy products are powering the global energy transition",
-      "link": "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html"
+      "src": "CGTN·Sports",
+      "title": "Beijing Ducks bag fourth CBA win in a row, Hu Jinqiu reaches milestone",
+      "link": "https://news.cgtn.com/news/2026-12-17/Beijing-Ducks-bag-fourth-CBA-win-in-a-row-Hu-Jinqiu-reaches-milestone-1SWvgkPtl1C/p.html"
     },
     {
       "id": "n08",
-      "date": "2026-12-16",
-      "src": "CGTN·Culture",
-      "title": "Trailer | The Other Side of the Mountain",
-      "link": "https://news.cgtn.com/news/2026-12-16/Trailer-The-Other-Side-of-the-Mountain-1SUG6UdUWmQ/p.html"
+      "date": "2026-12-17",
+      "src": "CGTN·Business",
+      "title": "China's new energy products are powering the global energy transition",
+      "link": "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html"
     },
     {
       "id": "n09",
@@ -68,45 +68,45 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
+      "date": "2026-12-14",
+      "src": "CGTN·Culture",
+      "title": "Harbin's giant snowmen return for another winter",
+      "link": "https://news.cgtn.com/news/2026-12-14/Harbin-s-giant-snowmen-return-for-another-winter-1SRREzxk2CQ/p.html"
+    },
+    {
+      "id": "n11",
       "date": "2026-12-11",
       "src": "CGTN·Business",
       "title": "Coffee is the G20's test case",
       "link": "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html"
     },
     {
-      "id": "n11",
-      "date": "2026-12-09",
-      "src": "CGTN·Travel",
-      "title": "Chengkan's poetic architecture",
-      "link": "https://news.cgtn.com/news/2026-12-09/Chengkan-s-poetic-architecture-1SK3PDw1CBq/p.html"
-    },
-    {
       "id": "n12",
-      "date": "2026-12-07",
-      "src": "CGTN·Sports",
-      "title": "CMG, IOC sign new cooperation agreement for 2028 Olympics",
-      "link": "https://news.cgtn.com/news/2026-12-07/CMG-IOC-sign-new-cooperation-agreement-for-2028-Olympics-1SGleidjrAA/p.html"
+      "date": "2026-12-10",
+      "src": "CGTN·Culture",
+      "title": "Director Bingham Bryant draws inspiration from Lu Xun's short stories",
+      "link": "https://news.cgtn.com/news/2026-12-10/Director-Bingham-Bryant-draws-inspiration-from-Lu-Xun-s-short-stories-1SLiVOx9oo8/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-12-07",
-      "src": "CGTN·Culture",
-      "title": "Artists, traditional arts masters honored for Asia-Pacific exchange",
-      "link": "https://news.cgtn.com/news/2026-12-07/Artists-traditional-arts-masters-honored-for-Asia-Pacific-exchange-1SGiAguR9EQ/p.html"
+      "date": "2026-12-09",
+      "src": "CGTN·Travel",
+      "title": "Where’s Alex? Lost in a sea of cars",
+      "link": "https://news.cgtn.com/news/2026-12-09/Where-s-Alex-Lost-in-a-sea-of-cars-1SIgiXpeNB6/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-25",
+      "date": "2026-12-08",
       "src": "CGTN·Travel",
-      "title": "How the Hani people shaped a living landscape through coexistence",
-      "link": "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html"
+      "title": "Fish Lantern Parade: Touching the Fish for Good Luck",
+      "link": "https://news.cgtn.com/news/2026-12-08/Fish-Lantern-Parade-Touching-the-Fish-for-Good-Luck-1SI7K5e20IE/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-11-13",
+      "date": "2026-11-18",
       "src": "CGTN·Sports",
-      "title": "China drawn alongside DPRK, ROK, Philippines in LA 2028 qualifying",
-      "link": "https://news.cgtn.com/news/2026-11-13/China-drawn-alongside-DPRK-ROK-Philippines-in-LA-2028-qualifying-1S20ZKCzZqU/p.html"
+      "title": "Six more nations secure places at 2027 Africa Cup of Nations",
+      "link": "https://newsaf.cgtn.com/news/2026-11-18/Six-more-nations-secure-places-at-2027-Africa-Cup-of-Nations-1SaGvFGY4PS/p.html"
     }
   ],
   "readings": [
