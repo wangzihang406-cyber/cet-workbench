@@ -27,58 +27,58 @@ window.CET_CONTENT = {
     {
       "id": "n04",
       "date": "2026-12-22",
-      "src": "CGTN·Sports",
-      "title": "Cyclists compete across China-Vietnam border",
-      "link": "https://news.cgtn.com/news/2026-12-22/Cyclists-compete-across-China-Vietnam-border-1T5lKrvSQlW/p.html"
+      "src": "CGTN·Culture",
+      "title": "Global IPs meet local creativity in Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-22/Global-IPs-meet-local-creativity-in-Shanghai-1T52q4gQt8Y/p.html"
     },
     {
       "id": "n05",
+      "date": "2026-12-22",
+      "src": "CGTN·Culture",
+      "title": "Spain's first Chinese film festival brings the big screen to Madrid",
+      "link": "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html"
+    },
+    {
+      "id": "n06",
       "date": "2026-12-21",
       "src": "CGTN·Travel",
       "title": "Achievements made by China's homegrown aircraft C919 in 2027",
       "link": "https://news.cgtn.com/news/2026-12-21/Achievements-made-by-China-s-homegrown-aircraft-C919-in-2027-1T3inOdKvrq/p.html"
     },
     {
-      "id": "n06",
+      "id": "n07",
       "date": "2026-12-21",
       "src": "CGTN·China",
       "title": "Li Junru: Our goal is shared prosperity – for everyone",
       "link": "https://news.cgtn.com/news/2026-12-21/Li-Junru-Our-goal-is-shared-prosperity-for-everyone-1T2i1l5PqGk/p.html"
     },
     {
-      "id": "n07",
-      "date": "2026-12-19",
-      "src": "CGTN·Culture",
-      "title": "Harbin Ice-Snow World brings 'Frozen' to life",
-      "link": "https://news.cgtn.com/news/2026-12-19/Harbin-Ice-Snow-World-brings-Frozen-to-life-1T07MkB10vS/p.html"
-    },
-    {
       "id": "n08",
-      "date": "2026-12-17",
+      "date": "2026-12-20",
       "src": "CGTN·Sports",
-      "title": "Beijing Ducks bag fourth CBA win in a row, Hu Jinqiu reaches milestone",
-      "link": "https://news.cgtn.com/news/2026-12-17/Beijing-Ducks-bag-fourth-CBA-win-in-a-row-Hu-Jinqiu-reaches-milestone-1SWvgkPtl1C/p.html"
+      "title": "Southern Tigers snap Royal Fighters' five-game winning streak in CBA",
+      "link": "https://news.cgtn.com/news/2026-12-20/Southern-Tigers-snap-Royal-Fighters-five-game-winning-streak-in-CBA-1T1t1skhvr2/p.html"
     },
     {
       "id": "n09",
+      "date": "2026-12-18",
+      "src": "CGTN·Sports",
+      "title": "The sports moments of 2026 we can't forget",
+      "link": "https://news.cgtn.com/news/2026-12-18/The-sports-moments-of-2026-we-can-t-forget-1SYfy5kl5VC/p.html"
+    },
+    {
+      "id": "n10",
       "date": "2026-12-17",
       "src": "CGTN·Business",
       "title": "China's new energy products are powering the global energy transition",
       "link": "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html"
     },
     {
-      "id": "n10",
+      "id": "n11",
       "date": "2026-12-15",
       "src": "CGTN·Business",
       "title": "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade",
       "link": "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html"
-    },
-    {
-      "id": "n11",
-      "date": "2026-12-14",
-      "src": "CGTN·Culture",
-      "title": "Harbin's giant snowmen return for another winter",
-      "link": "https://news.cgtn.com/news/2026-12-14/Harbin-s-giant-snowmen-return-for-another-winter-1SRREzxk2CQ/p.html"
     },
     {
       "id": "n12",
@@ -89,10 +89,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n13",
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "src": "CGTN·Culture",
-      "title": "Director Bingham Bryant draws inspiration from Lu Xun's short stories",
-      "link": "https://news.cgtn.com/news/2026-12-10/Director-Bingham-Bryant-draws-inspiration-from-Lu-Xun-s-short-stories-1SLiVOx9oo8/p.html"
+      "title": "One voice, two cultures",
+      "link": "https://news.cgtn.com/news/2026-12-09/One-voice-two-cultures-1SBP4Sos0rm/p.html"
     },
     {
       "id": "n14",
@@ -103,10 +103,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n15",
-      "date": "2026-11-18",
+      "date": "2026-11-10",
       "src": "CGTN·Sports",
-      "title": "Six more nations secure places at 2027 Africa Cup of Nations",
-      "link": "https://newsaf.cgtn.com/news/2026-11-18/Six-more-nations-secure-places-at-2027-Africa-Cup-of-Nations-1SaGvFGY4PS/p.html"
+      "title": "China sweeps artistic gymnastics team golds at Dakar Youth Olympics",
+      "link": "https://news.cgtn.com/news/2026-11-10/China-sweeps-artistic-gymnastics-team-golds-at-Dakar-Youth-Olympics-1RX1pzd7w2c/p.html"
     }
   ],
   "readings": [
