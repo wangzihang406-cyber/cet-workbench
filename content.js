@@ -5,24 +5,24 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "src": "CGTN·China",
-      "title": "Can US restriction on chips decide the AI race?",
-      "link": "https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html"
+      "title": "Eight missions on China's space agenda for 2027",
+      "link": "https://news.cgtn.com/news/2026-12-25/Eight-missions-on-China-s-space-agenda-for-2027-1Ta3uQflXhK/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "src": "CGTN·China",
-      "title": "CGTN Poll Review 2026: Why the world needs China more than ever",
-      "link": "https://news.cgtn.com/news/2026-12-24/CGTN-Poll-Review-2026-Why-the-world-needs-China-more-than-ever-1T8wC7sPJ6g/p.html"
+      "title": "CPC leadership meeting stresses actions to pave way for Party congress",
+      "link": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/p.html"
     },
     {
       "id": "n03",
       "date": "2026-12-22",
       "src": "CGTN·China",
-      "title": "Shannan: A living sanctuary of wildlife in Xizang",
-      "link": "https://news.cgtn.com/news/2026-12-22/Shannan-A-living-sanctuary-of-wildlife-in-Xizang-1T3BsDFeIeI/p.html"
+      "title": "Chinese FM calls on EU to view China objectively, rationally",
+      "link": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html"
     },
     {
       "id": "n04",
@@ -48,30 +48,30 @@ window.CET_CONTENT = {
     {
       "id": "n07",
       "date": "2026-12-17",
+      "src": "CGTN·Travel",
+      "title": "How to spend 24 hours in Hainan",
+      "link": "https://news.cgtn.com/news/2026-12-17/How-to-spend-24-hours-in-Hainan-1SWOZivxmQE/p.html"
+    },
+    {
+      "id": "n08",
+      "date": "2026-12-17",
       "src": "CGTN·Business",
       "title": "China's new energy products are powering the global energy transition",
       "link": "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html"
     },
     {
-      "id": "n08",
+      "id": "n09",
       "date": "2026-12-16",
       "src": "CGTN·Travel",
-      "title": "China's homegrown C919 to begin regular flights between Shanghai-Macao",
-      "link": "https://news.cgtn.com/news/2026-12-16/China-s-homegrown-C919-to-begin-regular-flights-between-Shanghai-Macao-1SVdi3SwWS4/p.html"
-    },
-    {
-      "id": "n09",
-      "date": "2026-12-15",
-      "src": "CGTN·Sports",
-      "title": "Riller's buzzer-beater gives Royal Fighters CBA win over Loong Lions",
-      "link": "https://news.cgtn.com/news/2026-12-15/Riller-s-buzzer-beater-gives-Royal-Fighters-CBA-win-over-Loong-Lions-1ST8ytJ1HAQ/p.html"
+      "title": "Trailer | The Other Side of the Mountain",
+      "link": "https://news.cgtn.com/news/2026-12-16/Trailer-The-Other-Side-of-the-Mountain-1SUG6UdUWmQ/p.html"
     },
     {
       "id": "n10",
       "date": "2026-12-15",
-      "src": "CGTN·Travel",
-      "title": "Welcome to 1988: When the whole street becomes a dance floor",
-      "link": "https://news.cgtn.com/news/2026-12-15/Welcome-to-1988-When-the-whole-street-becomes-a-dance-floor-1SRWKweUmu4/p.html"
+      "src": "CGTN·Sports",
+      "title": "Riller's buzzer-beater gives Royal Fighters CBA win over Loong Lions",
+      "link": "https://news.cgtn.com/news/2026-12-15/Riller-s-buzzer-beater-gives-Royal-Fighters-CBA-win-over-Loong-Lions-1ST8ytJ1HAQ/p.html"
     },
     {
       "id": "n11",
@@ -96,10 +96,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n14",
-      "date": "2026-12-08",
+      "date": "2026-12-05",
       "src": "CGTN·Travel",
-      "title": "Watching the fish lantern dance vs. actually trying it",
-      "link": "https://news.cgtn.com/news/2026-12-08/Watching-the-fish-lantern-dance-vs-actually-trying-it--1SI7uqnlzZC/p.html"
+      "title": "When elephants meet trains, people keep the peace",
+      "link": "https://news.cgtn.com/news/2026-12-05/When-elephants-meet-trains-people-keep-the-peace-1SCOMQdsxJC/p.html"
     },
     {
       "id": "n15",
