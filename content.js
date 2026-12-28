@@ -7,22 +7,22 @@ window.CET_CONTENT = {
       "id": "n01",
       "date": "2026-12-25",
       "src": "CGTN·China",
-      "title": "Sister partnership launches between China, US schools",
-      "link": "https://newsus.cgtn.com/news/2026-12-25/Sister-partnership-launches-between-China-US-schools-1T99QwryIG4/p.html"
+      "title": "CPC leadership meeting stresses actions to pave way for Party congress",
+      "link": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/p.html"
     },
     {
       "id": "n02",
       "date": "2026-12-24",
       "src": "CGTN·China",
-      "title": "Top legislature to advance fair-competition, state-assets rules",
-      "link": "https://news.cgtn.com/news/2026-12-24/Top-legislature-to-advance-fair-competition-state-assets-rules-1T8LHCaerRe/p.html"
+      "title": "Past to present, why they stand with the CPC",
+      "link": "https://news.cgtn.com/news/2026-12-24/Past-to-present-why-they-stand-with-the-CPC-1T7c6W0Tylq/p.html"
     },
     {
       "id": "n03",
       "date": "2026-12-23",
       "src": "CGTN·China",
-      "title": "Brazil apologizes for persecuting 9 Chinese under military regime",
-      "link": "https://news.cgtn.com/news/2026-12-23/Brazil-apologizes-for-persecuting-9-Chinese-under-military-regime-1T6mXky7iY8/p.html"
+      "title": "China's top political advisor pays official goodwill visit to Cambodia",
+      "link": "https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html"
     },
     {
       "id": "n04",
@@ -33,52 +33,52 @@ window.CET_CONTENT = {
     },
     {
       "id": "n05",
-      "date": "2026-12-20",
-      "src": "CGTN·Travel",
-      "title": "Tasting the harvest: Corn wine on Jingmai Mountain",
-      "link": "https://news.cgtn.com/news/2026-12-20/Tasting-the-harvest-Corn-wine-on-Jingmai-Mountain-1T1YZ8RppQY/p.html"
-    },
-    {
-      "id": "n06",
       "date": "2026-12-19",
       "src": "CGTN·Sports",
       "title": "Zhai Xiaochuan becomes all-time leading scorer for Beijing Ducks",
       "link": "https://news.cgtn.com/news/2026-12-19/Zhai-Xiaochuan-becomes-all-time-leading-scorer-for-Beijing-Ducks-1SZPEfSYC5i/p.html"
     },
     {
-      "id": "n07",
+      "id": "n06",
       "date": "2026-12-18",
       "src": "CGTN·Culture",
       "title": "Harbin Ice-Snow World is back, bigger than ever",
       "link": "https://news.cgtn.com/news/2026-12-18/Harbin-Ice-Snow-World-is-back-bigger-than-ever-1SYwYzzLeUw/p.html"
     },
     {
-      "id": "n08",
+      "id": "n07",
       "date": "2026-12-17",
       "src": "CGTN·Business",
       "title": "China's new energy products are powering the global energy transition",
       "link": "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html"
     },
     {
-      "id": "n09",
+      "id": "n08",
       "date": "2026-12-15",
       "src": "CGTN·Travel",
-      "title": "Welcome to 1988: When the whole street becomes a dance floor",
-      "link": "https://news.cgtn.com/news/2026-12-15/Welcome-to-1988-When-the-whole-street-becomes-a-dance-floor-1SRWKweUmu4/p.html"
+      "title": "Blang bags: A different kind of “designer” bag",
+      "link": "https://news.cgtn.com/news/2026-12-15/Blang-bags-A-different-kind-of-designer-bag-1STyhMGYFyw/p.html"
     },
     {
-      "id": "n10",
+      "id": "n09",
       "date": "2026-12-15",
       "src": "CGTN·Business",
       "title": "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade",
       "link": "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html"
     },
     {
-      "id": "n11",
+      "id": "n10",
       "date": "2026-12-11",
       "src": "CGTN·Sports",
       "title": "Chen makes semifinals, Wang keeps hopes alive at BWF World Tour Finals",
       "link": "https://news.cgtn.com/news/2026-12-11/Chen-makes-semifinals-Wang-keeps-hopes-alive-at-BWF-World-Tour-Finals-1SMx7aiOIoM/p.html"
+    },
+    {
+      "id": "n11",
+      "date": "2026-12-11",
+      "src": "CGTN·Travel",
+      "title": "Four unique villages in China make the UN's best tourism village list",
+      "link": "https://news.cgtn.com/news/2026-12-11/Four-unique-villages-in-China-make-the-UN-s-best-tourism-village-list-1SMLfEjfXm8/p.html"
     },
     {
       "id": "n12",
@@ -96,10 +96,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n14",
-      "date": "2026-12-08",
+      "date": "2026-12-02",
       "src": "CGTN·Travel",
-      "title": "Hanging off a waterfall: A rappelling challenge in Ningguo, Anhui",
-      "link": "https://news.cgtn.com/news/2026-12-08/Hanging-off-a-waterfall-A-rappelling-challenge-in-Ningguo-Anhui-1SI2EBf3pL2/p.html"
+      "title": "Five years on, the China-Laos Railway is changing lives",
+      "link": "https://news.cgtn.com/news/2026-12-02/Five-years-on-the-China-Laos-Railway-is-changing-lives-1SyfNhh5wtO/p.html"
     },
     {
       "id": "n15",
