@@ -5,94 +5,94 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
+      "date": "2026-12-28",
+      "src": "CGTN·Business",
+      "title": "Beyond the box office: Spillovers in China's 2026 economy",
+      "link": "https://news.cgtn.com/news/2026-12-28/Beyond-the-box-office-Spillovers-in-China-s-2026-economy-1TeLOfmVbWg/p.html"
+    },
+    {
+      "id": "n02",
+      "date": "2026-12-25",
+      "src": "CGTN·Business",
+      "title": "Global investors remain bullish on Chinese assets",
+      "link": "https://news.cgtn.com/news/2026-12-25/Global-investors-remain-bullish-on-Chinese-assets-1Ta0YR7SPW8/p.html"
+    },
+    {
+      "id": "n03",
       "date": "2026-12-25",
       "src": "CGTN·China",
       "title": "CPC leadership meeting stresses actions to pave way for Party congress",
       "link": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/p.html"
     },
     {
-      "id": "n02",
+      "id": "n04",
       "date": "2026-12-24",
       "src": "CGTN·China",
       "title": "Past to present, why they stand with the CPC",
       "link": "https://news.cgtn.com/news/2026-12-24/Past-to-present-why-they-stand-with-the-CPC-1T7c6W0Tylq/p.html"
     },
     {
-      "id": "n03",
+      "id": "n05",
       "date": "2026-12-23",
       "src": "CGTN·China",
       "title": "China's top political advisor pays official goodwill visit to Cambodia",
       "link": "https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html"
     },
     {
-      "id": "n04",
-      "date": "2026-12-22",
-      "src": "CGTN·Culture",
-      "title": "What does China eat on the winter solstice?",
-      "link": "https://news.cgtn.com/news/2026-12-22/What-does-China-eat-on-the-winter-solstice--1T5fe6q2dtS/p.html"
-    },
-    {
-      "id": "n05",
-      "date": "2026-12-19",
-      "src": "CGTN·Sports",
-      "title": "Zhai Xiaochuan becomes all-time leading scorer for Beijing Ducks",
-      "link": "https://news.cgtn.com/news/2026-12-19/Zhai-Xiaochuan-becomes-all-time-leading-scorer-for-Beijing-Ducks-1SZPEfSYC5i/p.html"
-    },
-    {
       "id": "n06",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "src": "CGTN·Culture",
-      "title": "Harbin Ice-Snow World is back, bigger than ever",
-      "link": "https://news.cgtn.com/news/2026-12-18/Harbin-Ice-Snow-World-is-back-bigger-than-ever-1SYwYzzLeUw/p.html"
+      "title": "France's royal porcelain treasures arrive in Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-21/France-s-royal-porcelain-treasures-arrive-in-Shanghai-1T3CW9S7FBu/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "src": "CGTN·Business",
-      "title": "China's new energy products are powering the global energy transition",
-      "link": "https://news.cgtn.com/news/2026-12-17/China-s-new-energy-products-are-powering-the-global-energy-transition-1SWVzHhCN7a/p.html"
+      "title": "Here's your weekly business roundup",
+      "link": "https://news.cgtn.com/news/2026-12-18/Here-s-your-weekly-business-roundup-1SYIzXrVXQQ/p.html"
     },
     {
       "id": "n08",
+      "date": "2026-12-17",
+      "src": "CGTN·Culture",
+      "title": "CMG unveils mascots for 2027 Spring Festival Gala",
+      "link": "https://news.cgtn.com/news/2026-12-17/Sheep-thrills-China-unveils-adorable-2027-New-Year-mascots-1SX9AUTLo4M/p.html"
+    },
+    {
+      "id": "n09",
       "date": "2026-12-15",
       "src": "CGTN·Travel",
       "title": "Blang bags: A different kind of “designer” bag",
       "link": "https://news.cgtn.com/news/2026-12-15/Blang-bags-A-different-kind-of-designer-bag-1STyhMGYFyw/p.html"
     },
     {
-      "id": "n09",
-      "date": "2026-12-15",
-      "src": "CGTN·Business",
-      "title": "Graphics | China's Jan.-Nov. economy: New drivers, resilient trade",
-      "link": "https://news.cgtn.com/news/2026-12-15/Graphics-China-s-Jan-Nov-economy-New-drivers-resilient-trade-1STfDTV3GYU/p.html"
-    },
-    {
       "id": "n10",
-      "date": "2026-12-11",
-      "src": "CGTN·Sports",
-      "title": "Chen makes semifinals, Wang keeps hopes alive at BWF World Tour Finals",
-      "link": "https://news.cgtn.com/news/2026-12-11/Chen-makes-semifinals-Wang-keeps-hopes-alive-at-BWF-World-Tour-Finals-1SMx7aiOIoM/p.html"
-    },
-    {
-      "id": "n11",
       "date": "2026-12-11",
       "src": "CGTN·Travel",
       "title": "Four unique villages in China make the UN's best tourism village list",
       "link": "https://news.cgtn.com/news/2026-12-11/Four-unique-villages-in-China-make-the-UN-s-best-tourism-village-list-1SMLfEjfXm8/p.html"
     },
     {
+      "id": "n11",
+      "date": "2026-12-10",
+      "src": "CGTN·Sports",
+      "title": "Christian Eriksen retires from football at 34",
+      "link": "https://news.cgtn.com/news/2026-12-10/Christian-Eriksen-retires-from-football-at-34-1SKTrbav92o/p.html"
+    },
+    {
       "id": "n12",
-      "date": "2026-12-11",
-      "src": "CGTN·Business",
-      "title": "Coffee is the G20's test case",
-      "link": "https://news.cgtn.com/news/2026-12-11/Coffee-is-the-G20-s-test-case-1SN80lQjj3O/p.html"
+      "date": "2026-12-09",
+      "src": "CGTN·Culture",
+      "title": "The Queen's Sword recreates ancient sacrificial rites",
+      "link": "https://news.cgtn.com/news/2026-12-09/The-Queen-s-Sword-recreates-ancient-sacrificial-rites-1SJT3b3ugHS/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-12-10",
-      "src": "CGTN·Culture",
-      "title": "AI tools in the new workplace: Friend or foe?",
-      "link": "https://news.cgtn.com/news/2026-12-10/AI-tools-in-the-new-workplace-Friend-or-foe--1SLgrpC2tYk/p.html"
+      "date": "2026-12-04",
+      "src": "CGTN·Sports",
+      "title": "One skip at a time: South African 'rope runner' takes on Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-04/One-skip-at-a-time-South-African-rope-runner-takes-on-Shanghai-1SzElZ48qC4/p.html"
     },
     {
       "id": "n14",
@@ -103,10 +103,10 @@ window.CET_CONTENT = {
     },
     {
       "id": "n15",
-      "date": "2026-11-13",
+      "date": "2026-11-01",
       "src": "CGTN·Sports",
-      "title": "Kane breaks England appearances record, scores winner against Croatia",
-      "link": "https://news.cgtn.com/news/2026-11-13/Kane-breaks-England-appearances-record-scores-winner-against-Croatia-1S21BAdIX5K/p.html"
+      "title": "Dakar 2026 Youth Olympics opens in historic first for Africa",
+      "link": "https://news.cgtn.com/news/2026-11-01/Dakar-2026-Youth-Olympics-opens-in-historic-first-for-Africa-1RI7RVnWsDu/p.html"
     }
   ],
   "readings": [
