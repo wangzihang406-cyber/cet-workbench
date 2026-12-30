@@ -40,17 +40,17 @@ window.CET_CONTENT = {
     },
     {
       "id": "n06",
-      "date": "2026-12-19",
+      "date": "2026-12-22",
       "src": "CGTN·Culture",
-      "title": "Former US Mayor on importance of US-China people-to-people relations",
-      "link": "https://newsus.cgtn.com/news/2026-12-19/Former-US-Mayor-on-importance-of-US-China-people-to-people-relations--1SZzjXQnEgo/p.html"
+      "title": "Global IPs meet local creativity in Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-22/Global-IPs-meet-local-creativity-in-Shanghai-1T52q4gQt8Y/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-18",
+      "date": "2026-12-22",
       "src": "CGTN·Culture",
-      "title": "Harbin Ice-Snow World is back, bigger than ever",
-      "link": "https://news.cgtn.com/news/2026-12-18/Harbin-Ice-Snow-World-is-back-bigger-than-ever-1SYwYzzLeUw/p.html"
+      "title": "Spain's first Chinese film festival brings the big screen to Madrid",
+      "link": "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html"
     },
     {
       "id": "n08",
@@ -61,52 +61,52 @@ window.CET_CONTENT = {
     },
     {
       "id": "n09",
+      "date": "2026-12-12",
+      "src": "CGTN·Culture",
+      "title": "China Popcast: Returnee grads, AI automation and China's new workplace",
+      "link": "https://news.cgtn.com/news/2026-12-12/China-Popcast-Returnee-grads-AI-automation-and-China-s-new-workplace-1SOkmh3FTS8/p.html"
+    },
+    {
+      "id": "n10",
       "date": "2026-12-11",
       "src": "CGTN·Travel",
       "title": "Four unique villages in China make the UN's best tourism village list",
       "link": "https://news.cgtn.com/news/2026-12-11/Four-unique-villages-in-China-make-the-UN-s-best-tourism-village-list-1SMLfEjfXm8/p.html"
     },
     {
-      "id": "n10",
-      "date": "2026-12-10",
-      "src": "CGTN·Culture",
-      "title": "Filmmaker Bingham Bryant on 'Mirage' and Chinese cinema",
-      "link": "https://news.cgtn.com/news/2026-12-10/Filmmaker-Bingham-Bryant-on-Mirage-and-Chinese-cinema-1SL3A5qFoL6/p.html"
-    },
-    {
       "id": "n11",
-      "date": "2026-12-09",
-      "src": "CGTN·Sports",
-      "title": "China drawn with Iran, Tajikistan, Malaysia at 2027 AFC U20 Asian Cup",
-      "link": "https://news.cgtn.com/news/2026-12-09/China-drawn-with-Iran-Tajikistan-Malaysia-at-2027-AFC-U20-Asian-Cup-1SJao4n2pgs/p.html"
-    },
-    {
-      "id": "n12",
       "date": "2026-12-09",
       "src": "CGTN·Travel",
       "title": "Chengkan's poetic architecture",
       "link": "https://news.cgtn.com/news/2026-12-09/Chengkan-s-poetic-architecture-1SK3PDw1CBq/p.html"
     },
     {
-      "id": "n13",
-      "date": "2026-12-07",
-      "src": "CGTN·Sports",
-      "title": "China wins fourth straight ITTF Mixed Team World Cup",
-      "link": "https://news.cgtn.com/news/2026-12-07/China-wins-fourth-straight-ITTF-Mixed-Team-World-Cup-1SFVcBJxB7i/p.html"
-    },
-    {
-      "id": "n14",
+      "id": "n12",
       "date": "2026-12-05",
       "src": "CGTN·Travel",
       "title": "Breathtaking sea of clouds engulfs Taihang Mountain road",
       "link": "https://news.cgtn.com/news/2026-12-05/Breathtaking-sea-of-clouds-engulfs-Taihang-Mountain-road-1SBzwA0OMNO/p.html"
     },
     {
-      "id": "n15",
-      "date": "2026-11-04",
+      "id": "n13",
+      "date": "2026-12-04",
       "src": "CGTN·Sports",
-      "title": "Kenya make rugby history with golden-point victory over Australia",
-      "link": "https://newsaf.cgtn.com/news/2026-11-04/Kenya-make-rugby-history-with-golden-point-victory-over-Australia-1RNxwNSJdio/p.html"
+      "title": "One skip at a time: South African 'rope runner' takes on Shanghai",
+      "link": "https://news.cgtn.com/news/2026-12-04/One-skip-at-a-time-South-African-rope-runner-takes-on-Shanghai-1SzElZ48qC4/p.html"
+    },
+    {
+      "id": "n14",
+      "date": "2026-12-04",
+      "src": "CGTN·Sports",
+      "title": "China takes two golds on day 3 at short-course swimming worlds",
+      "link": "https://news.cgtn.com/news/2026-12-04/China-takes-two-golds-on-day-3-at-short-course-swimming-worlds-1SB5ALDp7DG/p.html"
+    },
+    {
+      "id": "n15",
+      "date": "2026-11-08",
+      "src": "CGTN·Sports",
+      "title": "China retains women's trampoline team world title in Nanjing",
+      "link": "https://news.cgtn.com/news/2026-11-08/China-retains-women-s-trampoline-team-world-title-in-Nanjing-1RTHJuAjm48/p.html"
     }
   ],
   "readings": [
