@@ -5,31 +5,31 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
+      "date": "2026-12-29",
+      "src": "CGTN·China",
+      "title": "CMG unveils 4 sub-venues for 2027 Spring Festival Gala",
+      "link": "https://news.cgtn.com/news/2026-12-29/CMG-unveils-4-sub-venues-for-2027-Spring-Festival-Gala-1TgOjHeDrY4/p.html"
+    },
+    {
+      "id": "n02",
+      "date": "2026-12-29",
+      "src": "CGTN·China",
+      "title": "The other side of the mountain | Lights on the slope",
+      "link": "https://news.cgtn.com/news/2026-12-29/The-other-side-of-the-mountain-Lights-on-the-slope-1TgQurvOzAY/p.html"
+    },
+    {
+      "id": "n03",
+      "date": "2026-12-29",
+      "src": "CGTN·China",
+      "title": "Wang Yi: China condemns US's arbitrary use of force against Cuba",
+      "link": "https://news.cgtn.com/news/2026-12-29/Wang-Yi-China-condemns-US-s-arbitrary-use-of-force-against-Cuba-1TgpkgjrQU8/p.html"
+    },
+    {
+      "id": "n04",
       "date": "2026-12-28",
       "src": "CGTN·Business",
       "title": "Beyond the box office: Spillovers in China's 2026 economy",
       "link": "https://news.cgtn.com/news/2026-12-28/Beyond-the-box-office-Spillovers-in-China-s-2026-economy-1TeLOfmVbWg/p.html"
-    },
-    {
-      "id": "n02",
-      "date": "2026-12-28",
-      "src": "CGTN·China",
-      "title": "Guilin Declaration of 5th Lancang-Mekong Cooperation Leader's Meeting",
-      "link": "https://news.cgtn.com/news/2026-12-28/Guilin-Declaration-of-5th-Lancang-Mekong-Cooperation-Leader-s-Meeting-1Tf72kKyRVe/p.html"
-    },
-    {
-      "id": "n03",
-      "date": "2026-12-28",
-      "src": "CGTN·China",
-      "title": "Snow reveals giant tree-like patterns in Xinjiang's Gobi Desert",
-      "link": "https://news.cgtn.com/news/2026-12-28/Snow-reveals-giant-tree-like-patterns-in-Xinjiang-s-Gobi-Desert-1Tf8Mcdb0NG/p.html"
-    },
-    {
-      "id": "n04",
-      "date": "2026-12-26",
-      "src": "CGTN·China",
-      "title": "China Southern Airlines receives its 14th C919 aircraft",
-      "link": "https://news.cgtn.com/news/2026-12-26/China-Southern-Airlines-receives-its-14th-C919-aircraft-1TbWgK5lQas/p.html"
     },
     {
       "id": "n05",
@@ -61,45 +61,45 @@ window.CET_CONTENT = {
     },
     {
       "id": "n09",
-      "date": "2026-12-16",
+      "date": "2026-12-11",
       "src": "CGTN·Travel",
-      "title": "China's homegrown C919 to begin regular flights between Shanghai-Macao",
-      "link": "https://news.cgtn.com/news/2026-12-16/China-s-homegrown-C919-to-begin-regular-flights-between-Shanghai-Macao-1SVdi3SwWS4/p.html"
+      "title": "Four unique villages in China make the UN's best tourism village list",
+      "link": "https://news.cgtn.com/news/2026-12-11/Four-unique-villages-in-China-make-the-UN-s-best-tourism-village-list-1SMLfEjfXm8/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-12-15",
-      "src": "CGTN·Travel",
-      "title": "Can you grow coral from a broken branch?",
-      "link": "https://news.cgtn.com/news/2026-12-15/Can-you-grow-coral-from-a-broken-branch--1SRUQC6kpQ4/p.html"
-    },
-    {
-      "id": "n11",
       "date": "2026-12-10",
       "src": "CGTN·Culture",
       "title": "Filmmaker Bingham Bryant on 'Mirage' and Chinese cinema",
       "link": "https://news.cgtn.com/news/2026-12-10/Filmmaker-Bingham-Bryant-on-Mirage-and-Chinese-cinema-1SL3A5qFoL6/p.html"
     },
     {
-      "id": "n12",
+      "id": "n11",
       "date": "2026-12-09",
       "src": "CGTN·Sports",
       "title": "China drawn with Iran, Tajikistan, Malaysia at 2027 AFC U20 Asian Cup",
       "link": "https://news.cgtn.com/news/2026-12-09/China-drawn-with-Iran-Tajikistan-Malaysia-at-2027-AFC-U20-Asian-Cup-1SJao4n2pgs/p.html"
     },
     {
-      "id": "n13",
-      "date": "2026-12-08",
+      "id": "n12",
+      "date": "2026-12-09",
       "src": "CGTN·Travel",
-      "title": "Morning Flavors: Exploring Hefei's Bustling Siwan Market",
-      "link": "https://news.cgtn.com/news/2026-12-08/Morning-Flavors-Exploring-Hefei-s-Bustling-Siwan-Market-1SHBWrCLrlS/p.html"
+      "title": "Chengkan's poetic architecture",
+      "link": "https://news.cgtn.com/news/2026-12-09/Chengkan-s-poetic-architecture-1SK3PDw1CBq/p.html"
     },
     {
-      "id": "n14",
+      "id": "n13",
       "date": "2026-12-07",
       "src": "CGTN·Sports",
       "title": "China wins fourth straight ITTF Mixed Team World Cup",
       "link": "https://news.cgtn.com/news/2026-12-07/China-wins-fourth-straight-ITTF-Mixed-Team-World-Cup-1SFVcBJxB7i/p.html"
+    },
+    {
+      "id": "n14",
+      "date": "2026-12-05",
+      "src": "CGTN·Travel",
+      "title": "Breathtaking sea of clouds engulfs Taihang Mountain road",
+      "link": "https://news.cgtn.com/news/2026-12-05/Breathtaking-sea-of-clouds-engulfs-Taihang-Mountain-road-1SBzwA0OMNO/p.html"
     },
     {
       "id": "n15",
