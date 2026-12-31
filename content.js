@@ -5,31 +5,31 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "src": "CGTN·China",
-      "title": "CMG unveils 4 sub-venues for 2027 Spring Festival Gala",
-      "link": "https://news.cgtn.com/news/2026-12-29/CMG-unveils-4-sub-venues-for-2027-Spring-Festival-Gala-1TgOjHeDrY4/p.html"
+      "title": "The sheep and the New Year wishes it bears",
+      "link": "https://news.cgtn.com/news/2026-12-30/The-sheep-and-the-New-Year-wishes-it-bears-1Ti1NB3mPo4/p.html"
     },
     {
       "id": "n02",
       "date": "2026-12-29",
       "src": "CGTN·China",
-      "title": "The other side of the mountain | Lights on the slope",
-      "link": "https://news.cgtn.com/news/2026-12-29/The-other-side-of-the-mountain-Lights-on-the-slope-1TgQurvOzAY/p.html"
+      "title": "China's solar power capacity keeps expanding in 2026",
+      "link": "https://news.cgtn.com/news/2026-12-29/China-s-solar-power-capacity-keeps-expanding-in-2026-1TfsjguuHok/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-29",
-      "src": "CGTN·China",
-      "title": "Wang Yi: China condemns US's arbitrary use of force against Cuba",
-      "link": "https://news.cgtn.com/news/2026-12-29/Wang-Yi-China-condemns-US-s-arbitrary-use-of-force-against-Cuba-1TgpkgjrQU8/p.html"
-    },
-    {
-      "id": "n04",
       "date": "2026-12-28",
       "src": "CGTN·Business",
       "title": "Beyond the box office: Spillovers in China's 2026 economy",
       "link": "https://news.cgtn.com/news/2026-12-28/Beyond-the-box-office-Spillovers-in-China-s-2026-economy-1TeLOfmVbWg/p.html"
+    },
+    {
+      "id": "n04",
+      "date": "2026-12-28",
+      "src": "CGTN·China",
+      "title": "The Great Wall gets a snow-white makeover",
+      "link": "https://news.cgtn.com/news/2026-12-28/The-Great-Wall-gets-a-snow-white-makeover-1TePH1QtXzy/p.html"
     },
     {
       "id": "n05",
@@ -40,73 +40,73 @@ window.CET_CONTENT = {
     },
     {
       "id": "n06",
-      "date": "2026-12-22",
+      "date": "2026-12-18",
       "src": "CGTN·Culture",
-      "title": "Global IPs meet local creativity in Shanghai",
-      "link": "https://news.cgtn.com/news/2026-12-22/Global-IPs-meet-local-creativity-in-Shanghai-1T52q4gQt8Y/p.html"
+      "title": "'Avengers: Doomsday': A grand reunion, a divided reception",
+      "link": "https://news.cgtn.com/news/2026-12-18/-Avengers-Doomsday-A-grand-reunion-a-divided-reception-1SYwnxZHXoI/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-22",
-      "src": "CGTN·Culture",
-      "title": "Spain's first Chinese film festival brings the big screen to Madrid",
-      "link": "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html"
-    },
-    {
-      "id": "n08",
       "date": "2026-12-18",
       "src": "CGTN·Business",
       "title": "Here's your weekly business roundup",
       "link": "https://news.cgtn.com/news/2026-12-18/Here-s-your-weekly-business-roundup-1SYIzXrVXQQ/p.html"
     },
     {
-      "id": "n09",
-      "date": "2026-12-12",
+      "id": "n08",
+      "date": "2026-12-17",
       "src": "CGTN·Culture",
-      "title": "China Popcast: Returnee grads, AI automation and China's new workplace",
-      "link": "https://news.cgtn.com/news/2026-12-12/China-Popcast-Returnee-grads-AI-automation-and-China-s-new-workplace-1SOkmh3FTS8/p.html"
+      "title": "CMG unveils theme, logo and mascots for 2027 Spring Festival Gala",
+      "link": "https://news.cgtn.com/news/2026-12-17/CMG-unveils-theme-and-logo-for-2027-Spring-Festival-Gala-1SWAgBaksPm/p.html"
+    },
+    {
+      "id": "n09",
+      "date": "2026-12-14",
+      "src": "CGTN·Travel",
+      "title": "Surfing looks easy, until you have to stand up",
+      "link": "https://news.cgtn.com/news/2026-12-14/Surfing-looks-easy-until-you-have-to-stand-up-1SRL5kaue0o/p.html"
     },
     {
       "id": "n10",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "src": "CGTN·Travel",
-      "title": "Four unique villages in China make the UN's best tourism village list",
-      "link": "https://news.cgtn.com/news/2026-12-11/Four-unique-villages-in-China-make-the-UN-s-best-tourism-village-list-1SMLfEjfXm8/p.html"
+      "title": "Harbin's giant snowmen return for another winter",
+      "link": "https://news.cgtn.com/news/2026-12-14/Harbin-s-giant-snowmen-return-for-another-winter-1SRREzxk2CQ/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-12-09",
-      "src": "CGTN·Travel",
-      "title": "Chengkan's poetic architecture",
-      "link": "https://news.cgtn.com/news/2026-12-09/Chengkan-s-poetic-architecture-1SK3PDw1CBq/p.html"
+      "date": "2026-12-11",
+      "src": "CGTN·Culture",
+      "title": "Which traditional ethnic outfit is your favorite?",
+      "link": "https://news.cgtn.com/news/2026-12-11/Which-traditional-ethnic-outfit-is-your-favorite--1SLygNIj6cU/p.html"
     },
     {
       "id": "n12",
-      "date": "2026-12-05",
+      "date": "2026-12-08",
       "src": "CGTN·Travel",
-      "title": "Breathtaking sea of clouds engulfs Taihang Mountain road",
-      "link": "https://news.cgtn.com/news/2026-12-05/Breathtaking-sea-of-clouds-engulfs-Taihang-Mountain-road-1SBzwA0OMNO/p.html"
+      "title": "Would you board this flight?",
+      "link": "https://news.cgtn.com/news/2026-12-08/Would-you-board-this-flight--1SI806aAB7W/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-12-04",
+      "date": "2026-12-01",
       "src": "CGTN·Sports",
-      "title": "One skip at a time: South African 'rope runner' takes on Shanghai",
-      "link": "https://news.cgtn.com/news/2026-12-04/One-skip-at-a-time-South-African-rope-runner-takes-on-Shanghai-1SzElZ48qC4/p.html"
+      "title": "China builds momentum in pursuit of 4th ITTF Mixed Team title in a row",
+      "link": "https://news.cgtn.com/news/2026-12-01/China-builds-momentum-in-pursuit-of-4th-ITTF-Mixed-Team-title-in-a-row-1SvToii5U3K/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-12-04",
+      "date": "2026-11-29",
       "src": "CGTN·Sports",
-      "title": "China takes two golds on day 3 at short-course swimming worlds",
-      "link": "https://news.cgtn.com/news/2026-12-04/China-takes-two-golds-on-day-3-at-short-course-swimming-worlds-1SB5ALDp7DG/p.html"
+      "title": "Teenage skater Zhang Zixia sparks China's double bronze in Shanghai",
+      "link": "https://news.cgtn.com/news/2026-11-29/Teenage-skater-Zhang-Zixia-sparks-China-s-double-bronze-in-Shanghai-1SsCGGVvn7q/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-11-08",
+      "date": "2026-11-04",
       "src": "CGTN·Sports",
-      "title": "China retains women's trampoline team world title in Nanjing",
-      "link": "https://news.cgtn.com/news/2026-11-08/China-retains-women-s-trampoline-team-world-title-in-Nanjing-1RTHJuAjm48/p.html"
+      "title": "Kenya make rugby history with golden-point victory over Australia",
+      "link": "https://newsaf.cgtn.com/news/2026-11-04/Kenya-make-rugby-history-with-golden-point-victory-over-Australia-1RNxwNSJdio/p.html"
     }
   ],
   "readings": [
