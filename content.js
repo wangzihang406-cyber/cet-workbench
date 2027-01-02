@@ -40,24 +40,24 @@ window.CET_CONTENT = {
     },
     {
       "id": "n06",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "src": "CGTN·Culture",
-      "title": "A village tour at a Beijing museum",
-      "link": "https://news.cgtn.com/news/2026-12-23/A-village-tour-at-a-Beijing-museum-1T6P0vsG2EU/p.html"
+      "title": "CMG unveils 2027 documentary slate with global co-productions in focus",
+      "link": "https://news.cgtn.com/news/2026-12-24/CMG-unveils-2027-documentary-slate-with-global-co-productions-in-focus-1T8w7qyPHSU/p.html"
     },
     {
       "id": "n07",
-      "date": "2026-12-21",
-      "src": "CGTN·Culture",
-      "title": "France's royal porcelain treasures arrive in Shanghai",
-      "link": "https://news.cgtn.com/news/2026-12-21/France-s-royal-porcelain-treasures-arrive-in-Shanghai-1T3CW9S7FBu/p.html"
-    },
-    {
-      "id": "n08",
       "date": "2026-12-20",
       "src": "CGTN·Travel",
       "title": "Ever tried putting flowers in your scrambled eggs?",
       "link": "https://news.cgtn.com/news/2026-12-20/Ever-tried-putting-flowers-in-your-scrambled-eggs--1T1Zt7UX2ms/p.html"
+    },
+    {
+      "id": "n08",
+      "date": "2026-12-18",
+      "src": "CGTN·Culture",
+      "title": "Harbin Ice-Snow World is back, bigger than ever",
+      "link": "https://news.cgtn.com/news/2026-12-18/Harbin-Ice-Snow-World-is-back-bigger-than-ever-1SYwYzzLeUw/p.html"
     },
     {
       "id": "n09",
@@ -68,45 +68,45 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
+      "date": "2026-12-17",
+      "src": "CGTN·Culture",
+      "title": "CMG unveils theme, logo and mascots for 2027 Spring Festival Gala",
+      "link": "https://news.cgtn.com/news/2026-12-17/CMG-unveils-theme-and-logo-for-2027-Spring-Festival-Gala-1SWAgBaksPm/p.html"
+    },
+    {
+      "id": "n11",
+      "date": "2026-12-14",
+      "src": "CGTN·Sports",
+      "title": "From young to old: How Shandong is making table tennis a sport for all",
+      "link": "https://news.cgtn.com/news/2026-12-14/From-young-to-old-How-Shandong-is-making-table-tennis-a-sport-for-all-1SS4asFmWac/p.html"
+    },
+    {
+      "id": "n12",
       "date": "2026-12-13",
       "src": "CGTN·Travel",
       "title": "UN adds more Chinese villages to its Best Tourism Villages for 2026",
       "link": "https://newsus.cgtn.com/news/2026-12-13/UN-adds-more-Chinese-villages-to-its-Best-Tourism-Villages-for-2026-1SPaFr1Jdv2/p.html"
     },
     {
-      "id": "n11",
-      "date": "2026-12-12",
-      "src": "CGTN·Culture",
-      "title": "Nicaraguans in China introduce their culture and traditions",
-      "link": "https://news.cgtn.com/news/2026-12-12/Nicaraguans-in-China-introduce-their-culture-and-traditions-1SOnvxPFNmw/p.html"
-    },
-    {
-      "id": "n12",
+      "id": "n13",
       "date": "2026-12-11",
       "src": "CGTN·Travel",
       "title": "Six Chinese dining etiquette tips to know as UNESCO hails the cuisine",
       "link": "https://news.cgtn.com/news/2026-12-11/Six-Chinese-dining-etiquette-tips-to-know-as-UNESCO-hails-the-cuisine-1SMjS8TGniE/p.html"
     },
     {
-      "id": "n13",
-      "date": "2026-12-04",
-      "src": "CGTN·Sports",
-      "title": "China takes two golds on day 3 at short-course swimming worlds",
-      "link": "https://news.cgtn.com/news/2026-12-04/China-takes-two-golds-on-day-3-at-short-course-swimming-worlds-1SB5ALDp7DG/p.html"
-    },
-    {
       "id": "n14",
-      "date": "2026-11-24",
+      "date": "2026-11-29",
       "src": "CGTN·Sports",
-      "title": "Zhao scores twice to keep China's U17 World Cup hopes alive",
-      "link": "https://news.cgtn.com/news/2026-11-24/Zhao-scores-twice-to-keep-China-s-U17-World-Cup-hopes-alive-1Skg2oGAL16/p.html"
+      "title": "Teenage skater Zhang Zixia sparks China's double bronze in Shanghai",
+      "link": "https://news.cgtn.com/news/2026-11-29/Teenage-skater-Zhang-Zixia-sparks-China-s-double-bronze-in-Shanghai-1SsCGGVvn7q/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-11-07",
+      "date": "2026-11-27",
       "src": "CGTN·Sports",
-      "title": "Two races, two golds in one day for China's Chang Mohan at Dakar 2026",
-      "link": "https://news.cgtn.com/news/2026-11-07/Two-races-two-golds-in-one-day-for-China-s-Chang-Mohan-at-Dakar-2026-1RS7olCiWXu/p.html"
+      "title": "China routs Fiji to reach U17 World Cup knockout stage",
+      "link": "https://news.cgtn.com/news/2026-11-27/China-routs-Fiji-to-reach-U17-World-Cup-knockout-stage-1SpimUbMygE/p.html"
     }
   ],
   "readings": [
