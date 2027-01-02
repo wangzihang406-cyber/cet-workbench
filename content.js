@@ -5,24 +5,24 @@ window.CET_CONTENT = {
 "news": [
     {
       "id": "n01",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "src": "CGTN·China",
-      "title": "China targets over 75% intelligent coal mine capacity by 2030",
-      "link": "https://news.cgtn.com/news/2026-12-31/China-targets-over-75-intelligent-coal-mine-capacity-by-2030-1Tk4P8Be85a/p.html"
+      "title": "Chinese vice premier urges accuracy in national agricultural census",
+      "link": "https://news.cgtn.com/news/2027-01-02/Chinese-vice-premier-urges-accuracy-in-national-agricultural-census-1TmWw0ftLz2/p.html"
     },
     {
       "id": "n02",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "src": "CGTN·China",
-      "title": "Xi Jinping: Let us embrace 2027 with passion and hope",
-      "link": "https://news.cgtn.com/news/2026-12-31/Xi-Jinping-Let-us-embrace-2027-with-passion-and-hope-1TkqCZtOkeI/p.html"
+      "title": "A transformative year: Discovering China beyond the headlines",
+      "link": "https://news.cgtn.com/news/2027-01-01/A-transformative-year-Discovering-China-beyond-the-headlines-1TlvviCZdT2/p.html"
     },
     {
       "id": "n03",
-      "date": "2026-12-31",
+      "date": "2026-12-30",
       "src": "CGTN·China",
-      "title": "Super El Niño at peak, intensity to persist through January",
-      "link": "https://news.cgtn.com/news/2026-12-31/Super-El-Ni-o-at-peak-intensity-to-persist-through-January-1Tk3yKMm96o/p.html"
+      "title": "Somalia-China: 66 years of friendship in a new strategic era",
+      "link": "https://news.cgtn.com/news/2026-12-30/Somalia-China-66-years-of-friendship-in-a-new-strategic-era-1TiyWYXb4EE/p.html"
     },
     {
       "id": "n04",
@@ -34,30 +34,30 @@ window.CET_CONTENT = {
     {
       "id": "n05",
       "date": "2026-12-25",
-      "src": "CGTN·Travel",
-      "title": "When AI meets traditional Chinese medicine in Hefei",
-      "link": "https://news.cgtn.com/news/2026-12-25/When-AI-meets-traditional-Chinese-medicine-in-Hefei-1TaqpkbyIwM/p.html"
-    },
-    {
-      "id": "n06",
-      "date": "2026-12-25",
       "src": "CGTN·Business",
       "title": "Global investors remain bullish on Chinese assets",
       "link": "https://news.cgtn.com/news/2026-12-25/Global-investors-remain-bullish-on-Chinese-assets-1Ta0YR7SPW8/p.html"
     },
     {
-      "id": "n07",
+      "id": "n06",
       "date": "2026-12-23",
       "src": "CGTN·Culture",
       "title": "A village tour at a Beijing museum",
       "link": "https://news.cgtn.com/news/2026-12-23/A-village-tour-at-a-Beijing-museum-1T6P0vsG2EU/p.html"
     },
     {
-      "id": "n08",
+      "id": "n07",
       "date": "2026-12-21",
       "src": "CGTN·Culture",
       "title": "France's royal porcelain treasures arrive in Shanghai",
       "link": "https://news.cgtn.com/news/2026-12-21/France-s-royal-porcelain-treasures-arrive-in-Shanghai-1T3CW9S7FBu/p.html"
+    },
+    {
+      "id": "n08",
+      "date": "2026-12-20",
+      "src": "CGTN·Travel",
+      "title": "Ever tried putting flowers in your scrambled eggs?",
+      "link": "https://news.cgtn.com/news/2026-12-20/Ever-tried-putting-flowers-in-your-scrambled-eggs--1T1Zt7UX2ms/p.html"
     },
     {
       "id": "n09",
@@ -68,24 +68,24 @@ window.CET_CONTENT = {
     },
     {
       "id": "n10",
+      "date": "2026-12-13",
+      "src": "CGTN·Travel",
+      "title": "UN adds more Chinese villages to its Best Tourism Villages for 2026",
+      "link": "https://newsus.cgtn.com/news/2026-12-13/UN-adds-more-Chinese-villages-to-its-Best-Tourism-Villages-for-2026-1SPaFr1Jdv2/p.html"
+    },
+    {
+      "id": "n11",
       "date": "2026-12-12",
       "src": "CGTN·Culture",
       "title": "Nicaraguans in China introduce their culture and traditions",
       "link": "https://news.cgtn.com/news/2026-12-12/Nicaraguans-in-China-introduce-their-culture-and-traditions-1SOnvxPFNmw/p.html"
     },
     {
-      "id": "n11",
-      "date": "2026-12-09",
-      "src": "CGTN·Travel",
-      "title": "Teaching robots, one human move at a time",
-      "link": "https://news.cgtn.com/news/2026-12-09/Teaching-robots-one-human-move-at-a-time-1SK2G5mTgC4/p.html"
-    },
-    {
       "id": "n12",
-      "date": "2026-12-05",
+      "date": "2026-12-11",
       "src": "CGTN·Travel",
-      "title": "When elephants meet trains, people keep the peace",
-      "link": "https://news.cgtn.com/news/2026-12-05/When-elephants-meet-trains-people-keep-the-peace-1SCOMQdsxJC/p.html"
+      "title": "Six Chinese dining etiquette tips to know as UNESCO hails the cuisine",
+      "link": "https://news.cgtn.com/news/2026-12-11/Six-Chinese-dining-etiquette-tips-to-know-as-UNESCO-hails-the-cuisine-1SMjS8TGniE/p.html"
     },
     {
       "id": "n13",
